@@ -16,6 +16,8 @@ Installation should only be carried out in accordance with standard Blender Add-
 4) Select the downloaded zip file and click "Install Add-on from File".
 5) Enable Add-on by checking checkbox as shown below:
 
+Search for PDT in the Add-ons by typing _pdt_ into the search box.
+
 ![Enable PDT](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_install_1.png)
 
 Add-on will be displayed in the "N" (Ui) Panel of the 3D view under its own Tab as shown below:
