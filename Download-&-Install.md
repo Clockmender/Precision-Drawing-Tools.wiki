@@ -24,7 +24,7 @@ Add-on will be displayed in the "N" (Ui) Panel of the 3D view under its own Tab 
 
 Only one PDT menu (Design) is shown as expanded, by default all menus are expanded when the add-on is loaded.
 
-## Optional Button Labels
+## Optional Button Labels, Messages, Descriptions, etc.
 
 All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored in the file: _pdt_msg_strings.py_ You may edit this file to reflect any changes you want in button names, etc. but only edit the portion in quotes, **do not add any new lines, or delete any lines and do not change any of the PDT_ assignments at the start of each line**, for some options, alternatives have been suggested as shown below:
 
