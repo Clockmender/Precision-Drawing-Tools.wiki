@@ -34,7 +34,7 @@ All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored i
 
 It is recommended that you save a backup of this file in a safe location on your computer before performing any edits.
 
-Yo might also like to translate these into your own language, again only edit the message section in quotes, not the PDT_ assignments.
+You might also like to translate these into your own language, again only edit the message section in quotes, not the PDT_ assignments.
 
 ## Issues
 
