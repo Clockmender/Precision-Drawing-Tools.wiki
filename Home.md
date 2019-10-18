@@ -8,5 +8,5 @@ https://clockmender.uk/blender/precision-drawing-tools/
 
 The general plan is to get this Blender Add-on fully tested and accepted into the Blender 2.8 suite at some stage in the future.
 
-![PDT MAIN](https://github.com/Clockmender/Precision-Drawing-Tools//pdt_main.png)
+![PDT MAIN](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_main.png)
 
