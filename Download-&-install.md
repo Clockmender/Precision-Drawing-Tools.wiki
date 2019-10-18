@@ -31,3 +31,7 @@ All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored i
 ![Edit Messages](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_msg_edit.png)
 
 It is recommended that you save a backup of this file in a safe location on your computer before performing any edits.
+
+## Issues
+
+Please report any issues, or feature request, etc. using the Issues section of this Repository, that way they can be properly tracked, actioned and incorporated into the add-on.
