@@ -7,3 +7,5 @@ In the meantime, please see my website for more informations:
 https://clockmender.uk/blender/precision-drawing-tools/
 
 The general plan is to get this Blender Add-on fully tested and accepted into the Blender 2.8 suite at some stage in the future.
+
+/wiki-images/pdt_main.png
