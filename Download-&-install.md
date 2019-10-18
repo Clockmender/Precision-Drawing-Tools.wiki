@@ -26,7 +26,7 @@ Only one PDT menu (Design) is shown as expanded, by default all menus are expand
 
 ## Optional Button Labels
 
-All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored in the file: pdt_msg_strings.py You may edit this file to reflect any changes you want in button names, etc. but only edit the portion in quotes, **do not add any new lines, or delete any lines and do not change any of the PDT_ assignments at the start of each line**, for some options, alternatives have been suggested as shown below:
+All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored in the file: _pdt_msg_strings.py_ You may edit this file to reflect any changes you want in button names, etc. but only edit the portion in quotes, **do not add any new lines, or delete any lines and do not change any of the PDT_ assignments at the start of each line**, for some options, alternatives have been suggested as shown below:
 
 ![Edit Messages](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_msg_edit.png)
 
