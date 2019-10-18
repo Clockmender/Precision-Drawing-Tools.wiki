@@ -1,4 +1,4 @@
-## Precision Drawing Tools (PDT)
+## Precision Drawing Tools (PDT) Version 1.1.5
 
 Download should only be taken the from the official releases page:
 
