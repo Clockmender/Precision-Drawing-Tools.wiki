@@ -1,4 +1,4 @@
-## Welcome to the Precision-Drawing-Tools (PDT) wiki!
+## Welcome to the Precision-Drawing-Tools (PDT) Wiki.
 
 This is only the first entry of PDT to GitHub, much more work needs to be done over the coming months.
 
