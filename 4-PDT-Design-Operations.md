@@ -1,5 +1,3 @@
-## The PDT Design Operations.
-
 The menu for Operations:
 
 ![Operations](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_1.png)
