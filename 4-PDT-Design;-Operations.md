@@ -1,4 +1,4 @@
-The menu for Operations:
+The Menu for Operations:
 
 ![Operations](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_1.png)
 
@@ -31,3 +31,7 @@ This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Direct
 _Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
 
 _Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set Plane to **Top(XY)**, set _Move_ Operation, set Distance to 2, set Angle to 35.6 - Selected Object(s) are moved at this offset relative to XY plane.
+
+![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_2.png)
+
+Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the selected vertex at the corner of the mesh, the new vertex is shown as _Active_, using the **Delta** Button.
