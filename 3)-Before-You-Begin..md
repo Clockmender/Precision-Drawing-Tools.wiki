@@ -41,3 +41,7 @@ Then you can set the type of Operation you want to undertake, these will be disc
 _Setting the operation Mode._
 
 Setting the _Operation_ mode determines what the buttons below this command actually do, so for example to _move_ the _Cursor_ to _Absolute_ location, you would select _Cursor_ operation, set the input values for _X, Y & Z_ then click the **Absolute** button.
+
+Below is a table showing which Options are available in which Modes, including Edit, or Object modes in Blender:
+
+![Available Modes](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_4.png)
