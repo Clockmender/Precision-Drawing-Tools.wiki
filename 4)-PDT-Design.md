@@ -1,0 +1,35 @@
+## The PDT Design Operations.
+
+The menu for Operations:
+
+![Operations](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_1.png)
+
+This section of the menu deals with **Operations** and works with inputs from the **Variables** box.
+
+### Absolute:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Absolute (Global Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
+
+Uses X, Y & Z inputs from the Variables section as Absolute Values.
+
+_Example 1_: Place Cursor at XYZ = 1,4,3 - Select _Cursor_ Operation, set X to 1, Y to 4, Z to 3 - Cursor is moved to these coordinates.
+
+_Example 2_: Move Selected Object to 6,4,6 - Select _Move_ Operation, set X to 6, Y to 4, Z to 6 - Selected Object is moved to these coordinates.
+
+### Delta:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
+
+Uses X, Y & Z inputs from the Variables section as Absolute Values.
+
+_Example 1_: Place Cursor at 1,0,1 away from Selected Vertex, Set _Cursor_ Operation, set X to 1, Y to 0, Z to 1 - Cursor is placed at this offset from selected vertex.
+
+_Example 2_: Place New Vertex at 1,0,1 away from Selected Vertex, Set _New Vertex_ Operation, set X to 1, Y to 0, Z to 1 - A New Vertex is placed at this offset from the selected vertex.
+
+### Direction:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Directional (Polar Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Directional Inputs, consisting of a _Distance_ and an _Angle_.
+
+_Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
+
+_Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set Plane to **Top(XY)**, set _Move_ Operation, set Distance to 2, set Angle to 35.6 - Selected Object(s) are moved at this offset relative to XY plane.
