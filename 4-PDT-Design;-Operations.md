@@ -34,4 +34,4 @@ _Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set
 
 ![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_2.png)
 
-Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the selected vertex at the corner of the mesh, the new vertex is shown as _Active_, using the **Delta** Button.
+Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the selected vertex at the corner of the mesh, using the **Delta** Button, the new vertex is shown as _Active_.
