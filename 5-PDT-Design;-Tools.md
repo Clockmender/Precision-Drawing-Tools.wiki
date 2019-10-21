@@ -131,6 +131,6 @@ The Profile settings is the same as for Blender Bevel command, i.e. ranges from 
 
 Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, profile 0.5, select corner vertices to be filleted, set _Radius_ to 0.5, set _Segments_ to 6, set Profile to 0.5, check Use Vertices.
 
-![Fillet](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
+![Fillet](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_17.png)
 
 _The image shows two Before and Afters, in the bottom set Use Vertices was checked, in the top set it was not, this is how to fillet edges._
