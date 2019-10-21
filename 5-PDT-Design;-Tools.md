@@ -115,6 +115,22 @@ The intersection point need to lie within the area of the face.
 
 Example_1: Extend one edge to a disconnected face, select one edge and one face, click Edge To Face.
 
-![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
+![Edge To Face](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
 
 _Edge Extended, Before on Left, After on Right._
+
+## Fillet:
+
+This button is used to project an edge to its intersection with a disconnected face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Uses:  Radius, Segments & Profile inputs & Use Vertices checkbox.
+
+Selection: Any number of vertices, or edges by any method.
+
+The Profile settings is the same as for Blender Bevel command, i.e. ranges from 0 to 1, 0.05 is a convex fillet, 0.5 is a concave fillet.
+
+Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, profile 0.5, select corbner vertices to be filleted, set _Radius_ to 0.5, set _Segments_ to 6, set Profile to 0.5, check Use Vertices.
+
+![Fillet](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_17.png)
+
+_The image shows two Before and Afters, in the bottom set _Use Vertices _was checked, in the top set it was not, this is how to fillet edges._
