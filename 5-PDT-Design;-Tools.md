@@ -101,7 +101,7 @@ Selection: Select two Edges by any method.
 
 _Example 1_: Bisect two edges, select 2 co-planar edges, click _Bisector_ button.
 
-![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_14.png)
+![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_15.png)
 
 _Bisected Edges, Before on Left, After on Right, you can see both bisectors have been drawn._
 
@@ -113,6 +113,6 @@ Selection: Select only one edge and one disconnected face.
 
 Example_1: Extend one edge to a disconnected face, select one edge and one face, click Edge To Face.
 
-![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_15.png)
+![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
 
 _Edge Extended, Before on Left, After on Right._
