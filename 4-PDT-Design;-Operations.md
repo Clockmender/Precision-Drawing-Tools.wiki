@@ -46,7 +46,7 @@ _Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the sel
 
 ### Percent:
 
-This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a Percentage value between two locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a Percentage value between two locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space.
 
 Uses: Percent input & Flip % Checkbox.
 
