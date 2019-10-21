@@ -51,4 +51,4 @@ This button is used to set the Object Origin to the current Cursor location. You
 
 Selection: None required in Edit Mode, select one object in Object Mode.
 
-Example 1: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool.
+Example 1: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool, Origin is moved, but geometry is not move from its absolute position in World Space.
