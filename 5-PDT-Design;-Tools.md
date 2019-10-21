@@ -1,6 +1,6 @@
 The Menu for PDT Tools:
 
-![PDT Tools](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_7.png)
+![PDT Tools](../wiki-images/pdt_design_7.png)
 
 This section of the menu deals with the Tools, which work with their own variables, in some cases, they also use the Working Plane.
 
