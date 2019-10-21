@@ -49,3 +49,11 @@ _Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0
 ![Split](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_21.png)
 
 _You can see Before and after of the two examples described above._
+
+## Duplicate Geometry:
+
+This operation will duplicate geometry according to which operator is chosen.
+
+_Example 1_: Duplicate selected geometry 3 units at 78 degrees in front view, set Operation to _Duplicate Geometry_, set working plane to _Front(XZ)_, set Distance to 3 & Angle to 78, click _Direction_ button.
+
+![Duplicate](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_22.png)
