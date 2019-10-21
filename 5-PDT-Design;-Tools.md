@@ -32,3 +32,15 @@ Selection: in Edit Mode select three vertices with your mouse, the Active vertex
 _Example 1_: Set the Input variables to three vertices in Edit Mode, select the two rotational vertices, select the centre vertex. The Distance variable is set to the real separation of the first vertex and centre vertex in the front view, the Angle is set to the real angle between the three vertices, X, Y & Z inputs are set to the delta offset between the first and centre vertices.
 
 _Example 2_: Set the Input variables to three objects in Object Mode, select the two rotational objects, select the centre object. The Distance variable is set to the real separation of the first vertex and centre vertex in the front view, the Angle is set to the real angle between the three vertices, X, Y & Z inputs are set to the delta offset between the first and centre objects.
+
+## Join 2 Vertices:
+
+This button is used to join two disconnected vertices that do not form part of the same face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Selection: Select two vertices by any method.
+
+Example_1: Join two vertices, select two vertices that do not form part of the same face. If the vertices do form part of the same face you should use the standard Blender _Join_ command (hotkey j).
+
+![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_9.png)
+
+_The two Vertices have been joined to form, in this case, a Closed Loop, Before on the Left, After on the Right._
