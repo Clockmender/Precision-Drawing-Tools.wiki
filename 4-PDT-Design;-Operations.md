@@ -90,6 +90,29 @@ _Example 1_: Place Cursor at the Centre of an Arc drawn through three vertices -
 
 _Example 2_: Move Active Object to the Centre of an Arc drawn through three vertices - Select _Move_ Operation, select three objects, Active object is moved to Arc Centre.
 
-![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_4.png)
+![Arc Centre](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_4.png)
 
 _Cursor Placed at Arc Centre of Selected Vertices._
+
+### Intersection:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the calculation of the intersection.
+
+Uses: Active/All checkbox & Order when in Object Mode.
+
+Selection: Either four vertices, two edges, or four objects, features must be selected individually in Edit Mode, with the first two representing the first intersection line and the second two the second intersection line if vertices are used.
+
+Checking Active/All checkbox will cause the two _selected_ vertices, or objects, closest to the intersection to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
+
+If the objects, or vertices are not co-planar to the Working Plane, the intersection is calculated co-planar to the active feature. For a tapered face at an odd angle to a global plane, Blender tools can be used to orient the view so it is co-planar to your screen, then set _Working plane_ to View.
+
+In Object mode, the Order selector is used to determine which objects represent which intersection line, this has no effect in Edit mode. This is a selector so for example Order 1,2,3,4 with four objects named Bolt1, Bolt2 Bolt3, Bolt4 would first put these in alphabetic order then use Bolt1 & Bolt2 for the first line, then Bolt3 and Bolt 4 for the second line. The order of the line's objects is not important, so 2,1,4,3 would have the same effect and is therefore not listed.
+
+_Example 1_: Place Cursor at the Intersection of two edges in the front view - Select _Cursor_ Operation, set _Working Plane_ to Front, select two edges.
+
+_Example 2_: Move Active Object to the Intersection of imaginary lines drawn through four objects in the Top view - Select _Move_ Operation, set _Working Plane_ to Top, select four objects, set Order, Active object is moved to Intersection.
+
+![Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_5.png)
+
+_Cursor Placed at intersection of Two Edges._
+
