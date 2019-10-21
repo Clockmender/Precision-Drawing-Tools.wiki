@@ -111,6 +111,8 @@ This button is used to project an edge to its intersection with a disconnected f
 
 Selection: Select only one edge and one disconnected face.
 
+The intersection point need to lie within the area of the face.
+
 Example_1: Extend one edge to a disconnected face, select one edge and one face, click Edge To Face.
 
 ![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
