@@ -14,14 +14,14 @@ Selection: in Edit Mode select two vertices with your mouse, the Active vertex i
 
 _Example 1_: Set the Input variables to two vertices in Edit Mode in Front view, set _Working Plane_ to Front, select the rotational vertex, select the centre vertex. The Distance variable is set to the apparent separation fo the two vertices in the front view, the Angle is set to the apparent angle relative to horizontal in the front view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
 
-_Example 2_: Set the Input variables to two objects in Object Mode in Top view, set _Working Plane_ to Top, select the rotational object, select the centre object. The Distance variable is set to the apparent separation of the two objects in the top view, the Angle is set to the apparent angle relative to horizontal in the top view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
+_Example 2_: Set the Input variables to two objects in Object Mode in Top view, set _Working Plane_ to Top(XY), select the rotational object, select the centre object. The Distance variable is set to the apparent separation of the two objects in the top view, the Angle is set to the apparent angle relative to horizontal in the top view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
 
 ![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_8.png)
 
 _Parameters set from two Vertices in Front Working Plane._
 
 
-## Set A/D #D:
+## Set A/D 3D:
 
 This button is used to measure the angle subtended by three vertices, or three objects. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant because the angle is calculated in 3D space.
 
@@ -51,4 +51,24 @@ This button is used to set the Object Origin to the current Cursor location. You
 
 Selection: None required in Edit Mode, select one object in Object Mode.
 
-Example 1: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool, Origin is moved, but geometry is not move from its absolute position in World Space.
+_Example 1_: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool, Origin is moved, but geometry is not move from its absolute position in World Space.
+
+## Taper:
+
+This button is used to set the Object Origin to the current Cursor location. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Uses: Move/Rot Axis Selector.
+
+Selection: Select vertices to be moved, then select fulcrum vertex with SHIFT+Mouse, active vertex is considered the rotational centre.
+
+_Example 1_: Taper the end of a cube in front view - 25 degrees, set Angle to -25 degrees (25 degrees clockwise), select all vertices to be tapered, SHIFT+Mouse select centre of rotation point vertex, set Move/Rot selector to _RotY,MovX_, set Working Plane to Front(XZ), click _Taper_.
+
+The significance of _RotY,MovX_ is that the Y axis is used as the rotation axis and vertices will be moved along the X axis, in View _Working Plane_ Mode, remember these are then _Local_ axes, not _Global_ ones.
+
+![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_10.png)
+
+_Before_.
+
+![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_11.png)
+
+_After_.
