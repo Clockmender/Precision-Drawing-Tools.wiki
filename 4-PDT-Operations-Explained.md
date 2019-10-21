@@ -56,4 +56,16 @@ This operation will duplicate geometry according to which operator is chosen.
 
 _Example 1_: Duplicate selected geometry 3 units at 78 degrees in front view, set Operation to _Duplicate Geometry_, set working plane to _Front(XZ)_, set Distance to 3 & Angle to 78, click _Direction_ button.
 
-![Duplicate](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_22.png)
+![Duplicate Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_22.png)
+
+You can see Before and After states of a Duplication.
+
+## Extrude Geometry:
+
+This operation will extrude geometry, not just the vertices as with Extrude Vertex, but faces and edges as well.
+
+_Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation to _Extrude Geometry_, set Working Plane to _Front_, set X, Y & Z to 1,0.5,0.6 respectively, click _Delta_ button.
+
+![Extrude Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_23.png)
+
+_You can see the top face has been extruded in all three axes as one operation._
