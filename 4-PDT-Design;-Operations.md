@@ -8,7 +8,9 @@ This section of the menu deals with **Operations** and works with inputs from th
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Absolute (Global Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
 
-Uses X, Y & Z inputs from the Variables section as Absolute Values.
+Uses: X, Y & Z inputs from the Variables section as Absolute Values.
+
+Selection: No selections are required, other than to manipulate geometry, or objects.
 
 _Example 1_: Place Cursor at XYZ = 1,4,3 - Select _Cursor_ Operation, set X to 1, Y to 4, Z to 3 - Cursor is moved to these coordinates.
 
@@ -18,7 +20,9 @@ _Example 2_: Move Selected Object to 6,4,6 - Select _Move_ Operation, set X to 6
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is important, because, if set to _View_, the interpretation of the Delta inputs, consisting of 3-axis coordinates, is in the view's _local_ axes, otherwise they are considered to be along the _global_ axes.
 
-Uses X, Y & Z inputs from the Variables section as Absolute Values.
+Uses: X, Y & Z inputs from the Variables section as Absolute Values.
+
+Selection: In Edit Mode an Active Vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
 _Example 1_: Place Cursor at 1,0,1 away from Selected Vertex, Set _Cursor_ Operation, set X to 1, Y to 0, Z to 1 - Cursor is placed at this offset from selected vertex.
 
@@ -27,6 +31,10 @@ _Example 2_: Place New Vertex at 1,0,1 away from Selected Vertex, Set _New Verte
 ### Direction:
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Directional (Polar Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Directional Inputs, consisting of a _Distance_ and an _Angle_, assumed to be in the view's local axes if in _view_ mode, or along the axes defined by the view setting; X & Y in the case of _Top_, etc.
+
+Uses: Direction & Angle inputs.
+
+Selection: In Edit Mode an Active Vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
 _Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
 
