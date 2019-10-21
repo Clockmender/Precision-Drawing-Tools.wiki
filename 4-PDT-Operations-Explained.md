@@ -24,7 +24,7 @@ This operation is concerned with placing a New Vertex according to the various o
 
 _Example 1:_ Place a New Vertex and the intersection of two edges, set Operation to _New Vertex_, set Working Plane to _Front(XZ)_, select two edges, click _Intersect_ button.
 
-![Move Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_19.png)
+![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_19.png)
 
 _A new Vertex has been placed at the intersection of the two Edges._
 
@@ -32,9 +32,20 @@ _A new Vertex has been placed at the intersection of the two Edges._
 
 This operation only extrudes the vertices from selected geometry, so if you select a Face, and use this operation, only the vertices of the face will be extruded. this can also be used to "chase" a single vertex around a path, for example the edge of a complex bracket.
 
-_Example 1_: Extrude the vertices of a Face, set operation to _Extrude Vertices_, select the face, set some delta offsets, click _Delta_ button.
+_Example 1_: Extrude the vertices of a face, set operation to _Extrude Vertices_, select the face, set some delta offsets, click _Delta_ button.
 
-![Move Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_20.png)
+![Extrude Vertices](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_20.png)
 
 _Only the Vertices from the Face have been extruded as edges._
 
+## Split Edges:
+
+This operation will split edges according to the operator you use. It will result in the face having one more vertex per operation, so a quad becomes a 5 sided Ngon. This initial split point is halfway along the chosen edge(s). If the system detects that you are going to split connecting edges of a face, which would ruin the topology, an error is given and the operation does not complete.
+
+_Example 1_: Split the edge of a face at 25% of the way along it, set Operation to _Split_, set Percent to 25, select one edge, click _Percent_ button.
+
+_Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0.4 in Z, set Operation to _Split_, set X to 0.8 & Z to 0.4, select two edges, click _Delta_ button.
+
+![Split](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_20.png)
+
+_You can see Before and after of the two examples described above._
