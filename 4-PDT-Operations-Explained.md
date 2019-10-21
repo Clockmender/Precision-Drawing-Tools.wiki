@@ -44,7 +44,7 @@ This operation will split edges according to the operator you use. It will resul
 
 _Example 1_: Split the edge of a face at 25% of the way along it, set Operation to _Split_, set Percent to 25, select one edge, click _Percent_ button.
 
-_Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0.4 in Z, set Operation to _Split_, set X to 0.8 & Z to 0.4, select two edges, click _Delta_ button.
+_Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0.4 in Z, set Operation to _Split_, set Working Plane to _Front(XZ)_, set X to 0.8 & Z to 0.4, select two edges, click _Delta_ button.
 
 ![Split](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_21.png)
 
