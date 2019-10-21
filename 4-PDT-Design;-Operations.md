@@ -116,3 +116,7 @@ _Example 2_: Move Active Object to the Intersection of imaginary lines drawn thr
 
 _Cursor Placed at intersection of Two Edges._
 
+![Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_6.png)
+
+_Intersection four Vertices, showing Before on the left and After on the Right, only Active Vertex has been moved._
+
