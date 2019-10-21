@@ -64,7 +64,7 @@ You can see Before and After states of a Duplication.
 
 This operation will extrude geometry, not just the vertices as with Extrude Vertex, but faces and edges as well.
 
-_Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation to _Extrude Geometry_, set Working Plane to _Front_, set X, Y & Z to 1,0.5,0.6 respectively, click _Delta_ button.
+_Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation to _Extrude Geometry_, set Working Plane to _Front(XZ)_, set X, Y & Z to 1,0.5,0.6 respectively, click _Delta_ button.
 
 ![Extrude Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_23.png)
 
