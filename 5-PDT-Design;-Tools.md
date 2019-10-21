@@ -41,7 +41,7 @@ Selection: Select two vertices by any method.
 
 Example_1: Join two vertices, select two vertices that do not form part of the same face. If the vertices do form part of the same face you should use the standard Blender _Join_ command (hotkey j).
 
-![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_9.png)
+![Join 2 Verts](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_9.png)
 
 _The two Vertices have been joined to form, in this case, a Closed Loop, Before on the Left, After on the Right._
 
@@ -65,10 +65,30 @@ _Example 1_: Taper the end of a cube in front view - 25 degrees, set Angle to -2
 
 The significance of _RotY,MovX_ is that the Y axis is used as the rotation axis and vertices will be moved along the X axis, in View _Working Plane_ Mode, remember these are then _Local_ axes, not _Global_ ones.
 
-![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_10.png)
+![Taper 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_10.png)
 
 _Before, the face is at 90 degrees to horizontal._
 
-![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_11.png)
+![Taper 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_11.png)
 
 _After the face is now at 65 degrees to horizontal._
+
+## Intersect All:
+
+This button is used to cut edges at any point they intersect with other selected edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Selection: Select a set of Edges by any method.
+
+_Example 1_: Cut a set of edges at every point where they overlap, or intersect, select required edges, click _Intersect All_ button.
+
+![Intersect All 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_12.png)
+
+_Selected Edges Before._
+
+![Intersect All 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_13.png)
+
+_Selected Edges After, some have been removed._
+
+![Intersect All 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_14.png)
+
+_Selected Edges After Extrusion._
