@@ -4,7 +4,7 @@ The Menu for PDT Tools:
 
 This section of the menu deals with the Tools, which work with their own variables, in some cases, they also use the Working Plane.
 
-## Set A/D 2D:
+### Set A/D 2D:
 
 This button is used to measure the angle relative to horizontal in the Working Plane subtended by two vertices, or two objects. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is important, because, if set to _View_, the output will be calculated relative to the views local axes, however the view is oriented, otherwise it works with the global axes for the view.
 
@@ -21,7 +21,7 @@ _Example 2_: Set the Input variables to two objects in Object Mode in Top view, 
 _Parameters set from two Vertices in Front Working Plane._
 
 
-## Set A/D 3D:
+### Set A/D 3D:
 
 This button is used to measure the angle subtended by three vertices, or three objects. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant because the angle is calculated in 3D space.
 
@@ -33,7 +33,7 @@ _Example 1_: Set the Input variables to three vertices in Edit Mode, select the 
 
 _Example 2_: Set the Input variables to three objects in Object Mode, select the two rotational objects, select the centre object. The Distance variable is set to the real separation of the first vertex and centre vertex in the front view, the Angle is set to the real angle between the three vertices, X, Y & Z inputs are set to the delta offset between the first and centre objects.
 
-## Join 2 Vertices:
+### Join 2 Vertices:
 
 This button is used to join two disconnected vertices that do not form part of the same face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
@@ -45,7 +45,7 @@ Example_1: Join two vertices, select two vertices that do not form part of the s
 
 _The two Vertices have been joined to form, in this case, a Closed Loop, Before on the Left, After on the Right._
 
-## Origin To Cursor:
+### Origin To Cursor:
 
 This button is used to set the Object Origin to the current Cursor location. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works in Edit & Object Modes.
 
@@ -53,7 +53,7 @@ Selection: None required in Edit Mode, select one object in Object Mode.
 
 _Example 1_: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool, Origin is moved, but geometry is not moved from its absolute position in World Space.
 
-## Taper:
+### Taper:
 
 This button is used to set the Object Origin to the current Cursor location. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
@@ -73,7 +73,7 @@ _Before, the face is at 90 degrees to horizontal._
 
 _After the face is now at 65 degrees to horizontal._
 
-## Intersect All:
+### Intersect All:
 
 This button is used to cut edges at any point they intersect with other selected edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
@@ -93,7 +93,7 @@ _Selected Edges After, some have been removed._
 
 _Selected Edges After Extrusion._
 
-## Bisect:
+### Bisect:
 
 This button is used to form a Bisecting Edge between two other co-planar edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
@@ -105,7 +105,7 @@ _Example 1_: Bisect two edges, select 2 co-planar edges, click _Bisector_ button
 
 _Bisected Edges, Before on Left, After on Right, you can see both bisectors have been drawn._
 
-## Edge To Face:
+### Edge To Face:
 
 This button is used to project an edge to its intersection with a disconnected face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
@@ -119,7 +119,7 @@ Example_1: Extend one edge to a disconnected face, select one edge and one face,
 
 _Edge Extended, Before on Left, After on Right._
 
-## Fillet:
+### Fillet:
 
 This button is used to fillet the corners of geometry, either closed edge loops, or edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
