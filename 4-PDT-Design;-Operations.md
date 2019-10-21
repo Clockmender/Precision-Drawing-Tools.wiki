@@ -102,7 +102,7 @@ Uses: All/Active checkbox & Order when in Object Mode.
 
 Selection: Either four vertices, two edges, or four objects, vertices must be selected individually in Edit Mode, with the first two representing the first intersection line and the second two the second intersection line if vertices are used.
 
-Checking All/Active checkbox will cause the two _selected_ vertices, or objects, closest to the intersection to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected. if two _edges_ are selected, All/Active has no effect and both edges would be cleaned to the intersection in a _Move_ operation for example.
+Checking All/Active checkbox will cause the two _selected_ vertices, or objects, closest to the intersection to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected. if two _Edges_ are selected, All/Active has no effect and both edges would be cleaned to the intersection in a _Move_ operation for example.
 
 If the objects, or vertices are not co-planar to the Working Plane, the intersection is calculated co-planar to the active feature. For a tapered face at an odd angle to a global plane, Blender tools can be used to orient the view so it is co-planar to your screen, then set _Working plane_ to View.
 
