@@ -74,7 +74,7 @@ Cursor placed at Normal Intersection.
 
 ### Arc Centre:
 
-This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space. Sets the _Distance_ input to the radius of the arc described by the three locations
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the three locations are considered in 3D space. Sets the _Distance_ input to the radius of the arc described by the three locations
 
 Uses: No Inputs are taken.
 
