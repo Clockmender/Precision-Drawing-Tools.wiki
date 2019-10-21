@@ -44,3 +44,11 @@ Example_1: Join two vertices, select two vertices that do not form part of the s
 ![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_9.png)
 
 _The two Vertices have been joined to form, in this case, a Closed Loop, Before on the Left, After on the Right._
+
+## Origin To Cursor:
+
+This button is used to set the Object Origin to the current Cursor location. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works in Edit & Object Modes.
+
+Selection: None required in Edit Mode, select one object in Object Mode.
+
+Example 1: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3,2 respectively, set _Operation_ to Cursor, click _Absolute_ button to move cursor. Click _Origin To Cursor_ Tool.
