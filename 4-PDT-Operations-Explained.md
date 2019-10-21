@@ -58,7 +58,7 @@ _Example 1_: Duplicate selected geometry 3 units at 78 degrees in front view, se
 
 ![Duplicate Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_22.png)
 
-You can see Before and After states of a Duplication.
+_You can see Before and After states of a Duplication._
 
 ## Extrude Geometry:
 
