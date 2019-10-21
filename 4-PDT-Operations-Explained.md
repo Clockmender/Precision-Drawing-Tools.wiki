@@ -68,4 +68,4 @@ _Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation 
 
 ![Extrude Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_23.png)
 
-_You can see the top face has been extruded in all three axes as one operation._
+_You can see the Top Face has been Extruded in all three axes as one operation._
