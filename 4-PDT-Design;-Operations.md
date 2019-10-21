@@ -16,7 +16,7 @@ _Example 2_: Move Selected Object to 6,4,6 - Select _Move_ Operation, set X to 6
 
 ### Delta:
 
-This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Delta inputs consisting of 3 axis coordinates in the view's _local_ axes.
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is important, because, if set to _View_, the interpretation of the Delta inputs, consisting of 3-axis coordinates, is in the view's _local_ axes, otherwise they are considered to be along the _global_ axes.
 
 Uses X, Y & Z inputs from the Variables section as Absolute Values.
 
@@ -26,7 +26,7 @@ _Example 2_: Place New Vertex at 1,0,1 away from Selected Vertex, Set _New Verte
 
 ### Direction:
 
-This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Directional (Polar Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Directional Inputs, consisting of a _Distance_ and an _Angle_.
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Directional (Polar Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Directional Inputs, consisting of a _Distance_ and an _Angle_, assumed to be in the view's local axes if in _view_ mode, or along the axes defined by the view setting; X & Y in the case of _Top_, etc.
 
 _Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
 
