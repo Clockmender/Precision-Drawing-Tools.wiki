@@ -22,7 +22,7 @@ This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta 
 
 Uses: X, Y & Z inputs from the Variables section as Absolute Values.
 
-Selection: In Edit Mode an Active Vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
+Selection: In Edit Mode an Active vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
 _Example 1_: Place Cursor at 1,0,1 away from Selected Vertex, Set _Cursor_ Operation, set X to 1, Y to 0, Z to 1 - Cursor is placed at this offset from selected vertex.
 
@@ -34,7 +34,7 @@ This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Direct
 
 Uses: Direction & Angle inputs.
 
-Selection: In Edit Mode an Active Vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
+Selection: In Edit Mode an Active vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
 _Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
 
@@ -55,3 +55,35 @@ Selection: Either two vertices, or two objects, can be bulk selected.
 _Example 1_: Place Cursor at 45% of the separation between two vertices - Select _Cursor_ Operation, set Percent to 45 - Cursor is moved to 45% of the distance from the first vertex in your blend file, use Flip % to measure from the other vertex.
 
 _Example 2_: Move Active Object to 25% of separation between itself and one other object - Select _Move_ Operation, set Percent to 25 - Selected Object is moved to 25% of the distance between the two objects starting from the active object, use Flip % to measure from the other object.
+
+### Normal:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space.
+
+Uses: No Inputs are taken.
+
+Selection: Either three vertices including one Active vertex, or three objects including one Active object.
+
+_Example 1_: Place Cursor at Normal intersection of 1 vertex with two others - Select _Cursor_ Operation, select two vertices representing a line, select third (active) vertex.
+
+_Example 2_: Move Active Object at Normal intersection of Active Object with two others - Select _Move_ Operation, select two objects representing a line, select third (active) object.
+
+![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_3.png)
+
+Cursor placed at Normal Intersection.
+
+### Arc Centre:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space. Sets the _Distance_ input to the radius of the arc described by the three locations
+
+Uses: No Inputs are taken.
+
+Selection: Either three vertices, or three objects, can be bulk selected.
+
+_Example 1_: Place Cursor at the Centre of an Arc drawn through three vertices - Select _Cursor_ Operation, select three vertices.
+
+_Example 2_: Move Active Object to the Centre of an Arc drawn through three vertices - Select _Move_ Operation, select three objects, Active object is moved to Arc Centre.
+
+![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_4.png)
+
+Cursor Placed at Arc Centre of Selected Vertices.
