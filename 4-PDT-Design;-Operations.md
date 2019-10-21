@@ -62,11 +62,11 @@ _Example 2_: Move Active Object to 25% of separation between itself and one othe
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space.
 
-Uses: Active/All checkbox.
+Uses: All/Active checkbox.
 
 Selection: Either three vertices including one Active vertex, or three objects including one Active object.
 
-Checking Active/All checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
+Checking All/Active checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
 
 _Example 1_: Place Cursor at Normal intersection of 1 vertex with two others - Select _Cursor_ Operation, select two vertices representing a line, select third (active) vertex.
 
@@ -80,11 +80,11 @@ _Cursor placed at Normal Intersection._
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the three locations are considered in 3D space. Sets the _Distance_ input to the radius of the arc described by the three locations
 
-Uses: Active/All checkbox.
+Uses: All/Active checkbox.
 
 Selection: Either three vertices, or three objects, can be bulk selected.
 
-Checking Active/All checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
+Checking All/Active checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
 
 _Example 1_: Place Cursor at the Centre of an Arc drawn through three vertices - Select _Cursor_ Operation, select three vertices.
 
@@ -98,11 +98,11 @@ _Cursor Placed at Arc Centre of Selected Vertices._
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where two imaginary, or real, lines would intersect, as defined by four vertices, two edges, or four objects. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the calculation of the intersection.
 
-Uses: Active/All checkbox & Order when in Object Mode.
+Uses: All/Active checkbox & Order when in Object Mode.
 
 Selection: Either four vertices, two edges, or four objects, vertices must be selected individually in Edit Mode, with the first two representing the first intersection line and the second two the second intersection line if vertices are used.
 
-Checking Active/All checkbox will cause the two _selected_ vertices, or objects, closest to the intersection to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected. if two _edges_ are selected, Active/All has no effect and both edges would be cleaned to the intersection in a _Move_ operation for example.
+Checking All/Active checkbox will cause the two _selected_ vertices, or objects, closest to the intersection to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected. if two _edges_ are selected, All/Active has no effect and both edges would be cleaned to the intersection in a _Move_ operation for example.
 
 If the objects, or vertices are not co-planar to the Working Plane, the intersection is calculated co-planar to the active feature. For a tapered face at an odd angle to a global plane, Blender tools can be used to orient the view so it is co-planar to your screen, then set _Working plane_ to View.
 
