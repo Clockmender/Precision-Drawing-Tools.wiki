@@ -12,7 +12,7 @@ This operation is concerned with placing the **Pivot Point** according to the va
 
 This operation is concerned with moving Geometry, or Objects according to the various operators. geometry can be moved by _Absolute_ coordinates, _Delta_ Coordinates, _Directional_ Coordinates. in Edit mode, selected geometry is moved, in Object Mode selected Objects are moved.
 
-Example 1: Move selected vertices 0.8 units at 34 degrees in front view, Set Operation to _Move_, set Working Plane to _Front_, set Distance to 0.8, set angle to 34, click _Direction_ button.
+_Example 1_: Move selected vertices 0.8 units at 34 degrees in front view, Set Operation to _Move_, set Working Plane to _Front_, set Distance to 0.8, set angle to 34, click _Direction_ button.
 
 ![Move Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_18.png)
 
