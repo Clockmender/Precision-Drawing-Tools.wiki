@@ -67,8 +67,8 @@ The significance of _RotY,MovX_ is that the Y axis is used as the rotation axis 
 
 ![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_10.png)
 
-_Before_.
+_Before, the face is at 90 degrees to horizontal._
 
 ![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_11.png)
 
-_After_.
+_After the face is now at 65 degrees to horizontal._
