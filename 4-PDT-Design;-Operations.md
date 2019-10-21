@@ -16,7 +16,7 @@ _Example 2_: Move Selected Object to 6,4,6 - Select _Move_ Operation, set X to 6
 
 ### Delta:
 
-This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Delta (Incremental Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Delta inputs consisting of 3 axis coordinates in the view's _local_ axes.
 
 Uses X, Y & Z inputs from the Variables section as Absolute Values.
 
