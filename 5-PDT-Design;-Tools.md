@@ -121,7 +121,7 @@ _Edge Extended, Before on Left, After on Right._
 
 ## Fillet:
 
-This button is used to project an edge to its intersection with a disconnected face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+This button is used to fillet the corners of geometry, either closed edge loops, or edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
 Uses:  Radius, Segments & Profile inputs & Use Vertices checkbox.
 
