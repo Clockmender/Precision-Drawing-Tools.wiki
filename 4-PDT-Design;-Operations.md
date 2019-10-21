@@ -74,7 +74,7 @@ _Example 2_: Move Active Object at Normal intersection of Active Object with two
 
 ![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_3.png)
 
-Cursor placed at Normal Intersection.
+_Cursor placed at Normal Intersection._
 
 ### Arc Centre:
 
@@ -92,4 +92,4 @@ _Example 2_: Move Active Object to the Centre of an Arc drawn through three vert
 
 ![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_4.png)
 
-Cursor Placed at Arc Centre of Selected Vertices.
+_Cursor Placed at Arc Centre of Selected Vertices._
