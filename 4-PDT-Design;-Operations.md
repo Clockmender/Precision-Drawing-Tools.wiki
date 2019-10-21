@@ -43,3 +43,15 @@ _Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set
 ![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_2.png)
 
 _Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the selected vertex at the corner of the mesh, using the **Delta** Button, the new vertex is shown as Active._
+
+### Percent:
+
+This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a Percentage value between two locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes.
+
+Uses: Percent input & Flip % Checkbox.
+
+Selection: Either two vertices, or two objects, can be bulk selected.
+
+_Example 1_: Place Cursor at 45% of the separation between two vertices - Select _Cursor_ Operation, set Percent to 45 - Cursor is moved to 45% of the distance from the first vertex in your blend file, use Flip % to measure from the other vertex.
+
+_Example 2_: Move Active Object to 25% of separation between itself and one other object - Select _Move_ Operation, set Percent to 25 - Selected Object is moved to 25% of the distance between the two objects.
