@@ -28,3 +28,13 @@ _Example 1:_ Place a New Vertex and the intersection of two edges, set Operation
 
 _A new Vertex has been placed at the intersection of the two Edges._
 
+## Extrude Vertices:
+
+This operation only extrudes the vertices from selected geometry, so if you select a Face, and use this operation, only the vertices of the face will be extruded. this can also be used to "chase" a single vertex around a path, for example the edge of a complex bracket.
+
+_Example 1_: Extrude the vertices of a Face, set operation to _Extrude Vertices_, select the face, set some delta offsets, click _Delta_ button.
+
+![Move Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_20.png)
+
+_Only the Vertices from the Face have been extruded as edges._
+
