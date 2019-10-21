@@ -14,10 +14,21 @@ Selection: in Edit Mode select two vertices with your mouse, the Active vertex i
 
 _Example 1_: Set the Input variables to two vertices in Edit Mode in Front view, set _Working Plane_ to Front, select the rotational vertex, select the centre vertex. The Distance variable is set to the apparent separation fo the two vertices in the front view, the Angle is set to the apparent angle relative to horizontal in the front view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
 
-_Example 2_: Set the Input variables to two objects in Object Mode in Top view, set _Working Plane_ to Top, select the rotational object, select the centre object. The Distance variable is set to the apparent separation fo the two objects in the top view, the Angle is set to the apparent angle relative to horizontal in the top view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
+_Example 2_: Set the Input variables to two objects in Object Mode in Top view, set _Working Plane_ to Top, select the rotational object, select the centre object. The Distance variable is set to the apparent separation of the two objects in the top view, the Angle is set to the apparent angle relative to horizontal in the top view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
 
 ![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_8.png)
 
 _Parameters set from two Vertices in Front Working Plane._
 
 
+## Set A/D #D:
+
+This button is used to measure the angle subtended by three vertices, or three objects. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant because the angle is calculated in 3D space.
+
+Output: Sets the Distance, Angle, X, Y & Z input variables.
+
+Selection: in Edit Mode select three vertices with your mouse, the Active vertex is considered to be the centre of rotation, or fulcrum point. In Object Mode the Active object is similarly considered.
+
+_Example 1_: Set the Input variables to three vertices in Edit Mode, select the two rotational vertices, select the centre vertex. The Distance variable is set to the real separation of the first vertex and centre vertex in the front view, the Angle is set to the real angle between the three vertices, X, Y & Z inputs are set to the delta offset between the first and centre vertices.
+
+_Example 2_: Set the Input variables to three objects in Object Mode, select the two rotational objects, select the centre object. The Distance variable is set to the real separation of the first vertex and centre vertex in the front view, the Angle is set to the real angle between the three vertices, X, Y & Z inputs are set to the delta offset between the first and centre objects.
