@@ -129,7 +129,7 @@ Selection: Any number of vertices, or edges by any method.
 
 The Profile settings is the same as for Blender Bevel command, i.e. ranges from 0 to 1, 0.05 is a convex fillet, 0.5 is a concave fillet.
 
-Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, profile 0.5, select corbner vertices to be filleted, set _Radius_ to 0.5, set _Segments_ to 6, set Profile to 0.5, check Use Vertices.
+Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, profile 0.5, select corner vertices to be filleted, set _Radius_ to 0.5, set _Segments_ to 6, set Profile to 0.5, check Use Vertices.
 
 ![Fillet](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_17.png)
 
