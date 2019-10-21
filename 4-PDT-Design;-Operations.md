@@ -32,7 +32,9 @@ _Example 2_: Place New Vertex at 1,0,1 away from Selected Vertex, Set _New Verte
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to Directional (Polar Coordinates). You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is critical to the interpretation of the Directional Inputs, consisting of a _Distance_ and an _Angle_, assumed to be in the view's local axes if in _view_ mode, or along the axes defined by the view setting; X & Y in the case of _Top_, etc.
 
-Uses: Direction & Angle inputs.
+Uses: Direction & Angle inputs and Flip Angle checkbox.
+
+Checking **Flip Angle** check box will cause angle to flip 180 degrees.
 
 Selection: In Edit Mode an Active vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
@@ -60,9 +62,11 @@ _Example 2_: Move Active Object to 25% of separation between itself and one othe
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the two locations are considered in 3D space.
 
-Uses: No Inputs are taken.
+Uses: Active/All checkbox.
 
 Selection: Either three vertices including one Active vertex, or three objects including one Active object.
+
+Checking Active/All checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
 
 _Example 1_: Place Cursor at Normal intersection of 1 vertex with two others - Select _Cursor_ Operation, select two vertices representing a line, select third (active) vertex.
 
@@ -76,9 +80,11 @@ Cursor placed at Normal Intersection.
 
 This button is used to place the Cursor, Pivot Point, New Vertex, etc. to a point where one location would intersect normally with two other locations. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. The _Working Plane_ option is ignored as the three locations are considered in 3D space. Sets the _Distance_ input to the radius of the arc described by the three locations
 
-Uses: No Inputs are taken.
+Uses: Active/All checkbox.
 
 Selection: Either three vertices, or three objects, can be bulk selected.
+
+Checking Active/All checkbox will cause all _selected_ vertices, or objects to be affected in any of the geometry manipulators, otherwise only active vertex, or object is affected.
 
 _Example 1_: Place Cursor at the Centre of an Arc drawn through three vertices - Select _Cursor_ Operation, select three vertices.
 
