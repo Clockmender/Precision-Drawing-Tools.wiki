@@ -92,3 +92,27 @@ _Selected Edges After, some have been removed._
 ![Intersect All 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_14.png)
 
 _Selected Edges After Extrusion._
+
+## Bisect:
+
+This button is used to form a Bisecting Edge between two other co-planar edges. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Selection: Select two Edges by any method.
+
+_Example 1_: Bisect two edges, select 2 co-planar edges, click _Bisector_ button.
+
+![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_14.png)
+
+_Bisected Edges, Before on Left, After on Right, you can see both bisectors have been drawn._
+
+## Edge To Face:
+
+This button is used to project an edge to its intersection with a disconnected face. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+
+Selection: Select only one edge and one disconnected face.
+
+Example_1: Extend one edge to a disconnected face, select one edge and one face, click Edge To Face.
+
+![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_15.png)
+
+_Edge Extended, Before on Left, After on Right._
