@@ -54,4 +54,4 @@ Selection: Either two vertices, or two objects, can be bulk selected.
 
 _Example 1_: Place Cursor at 45% of the separation between two vertices - Select _Cursor_ Operation, set Percent to 45 - Cursor is moved to 45% of the distance from the first vertex in your blend file, use Flip % to measure from the other vertex.
 
-_Example 2_: Move Active Object to 25% of separation between itself and one other object - Select _Move_ Operation, set Percent to 25 - Selected Object is moved to 25% of the distance between the two objects.
+_Example 2_: Move Active Object to 25% of separation between itself and one other object - Select _Move_ Operation, set Percent to 25 - Selected Object is moved to 25% of the distance between the two objects starting from the active object, use Flip % to measure from the other object.
