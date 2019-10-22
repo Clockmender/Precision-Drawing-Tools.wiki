@@ -103,7 +103,7 @@ _Example 1_: Bisect two edges, select 2 co-planar edges, click _Bisector_ button
 
 ![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_15.png)
 
-_Bisected Edges, Before on Left, After on Right, you can see both bisectors have been drawn._
+_Bisected Edges, Before on Left, After on Right, you can see both Bisectors have been drawn._
 
 ### Edge To Face:
 
