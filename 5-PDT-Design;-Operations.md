@@ -38,9 +38,9 @@ Checking **Flip Angle** check box will cause angle to flip 180 degrees.
 
 Selection: In Edit Mode an Active vertex is required, this must be selected with the mouse, for many operations, others may be selected to manipulate geometry. In Object mode the same applies, but instead of _active_ vertex, an _active_ object.
 
-_Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(XZ)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
+_Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Front view. Set Plane to **Front(X-Z)**, set _Cursor_ Operation, set Distance to 1.6, set Angle to -46.25 - Cursor is placed at this offset relative to XZ plane.
 
-_Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set Plane to **Top(XY)**, set _Move_ Operation, set Distance to 2, set Angle to 35.6 - Selected Object(s) are moved at this offset relative to XY plane.
+_Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set Plane to **Top(X-Y)**, set _Move_ Operation, set Distance to 2, set Angle to 35.6 - Selected Object(s) are moved at this offset relative to XY plane.
 
 ![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_2.png)
 
