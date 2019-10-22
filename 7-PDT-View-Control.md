@@ -36,7 +36,7 @@ Set angle, click Roll View icon (Roll), view rotates about its normal axis to yo
 
 ### Isometric View:
 
-This button sets the view orientation to what a Draughtsman understands as a true isometric view. This is achieved by rotating a _front_ view 45 degrees about its vertical axis, then 35.2644 degrees about its horizontal axis.
+This button sets the view orientation to what a Draughtsman understands as a true isometric view. This is achieved by rotating a _front_ view 45 degrees about its vertical axis, then 35.2644 degrees about its horizontal axis. In the system this is achieved using an Absolute View Rotation of `Quaternion(0.8205, 0.4247, -0.1759, -0.3399)`
 
 ![View 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_view_2.png)
 
