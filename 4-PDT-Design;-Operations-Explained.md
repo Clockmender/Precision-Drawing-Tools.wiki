@@ -12,7 +12,7 @@ This operation is concerned with placing the **Pivot Point** according to the va
 
 This operation is concerned with moving Geometry, or Objects according to the various operators. geometry can be moved by _Absolute_ coordinates, _Delta_ Coordinates, _Directional_ Coordinates. in Edit mode, selected geometry is moved, in Object Mode selected Objects are moved.
 
-_Example 1_: Move selected geometry 0.8 units at 34 degrees in front view, Set Operation to _Move_, set Working Plane to _Front(XZ)_, set Distance to 0.8, set angle to 34, select geometry, click _Direction_ button.
+_Example 1_: Move selected geometry 0.8 units at 34 degrees in front view, Set Operation to _Move_, set Working Plane to _Front(X-Z)_, set Distance to 0.8, set angle to 34, select geometry, click _Direction_ button.
 
 ![Move Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_18.png)
 
@@ -22,7 +22,7 @@ _You can see the geometry Before and After the move._
 
 This operation is concerned with placing a New Vertex according to the various operators, the new vertex is set selected so it can then be manipulated.
 
-_Example 1:_ Place a New Vertex and the intersection of two edges, set Operation to _New Vertex_, set Working Plane to _Front(XZ)_, select two edges, click _Intersect_ button.
+_Example 1:_ Place a New Vertex and the intersection of two edges, set Operation to _New Vertex_, set Working Plane to _Front(X-Z)_, select two edges, click _Intersect_ button.
 
 ![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_19.png)
 
@@ -44,7 +44,7 @@ This operation will split edges according to the operator you use. It will resul
 
 _Example 1_: Split the edge of a face at 25% of the way along it, set Operation to _Split_, set Percent to 25, select one edge, click _Percent_ button.
 
-_Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0.4 in Z, set Operation to _Split_, set Working Plane to _Front(XZ)_, set X to 0.8 & Z to 0.4, select two edges, click _Delta_ button.
+_Example 2_: Split two edges of an extruded prism and move the split 0.8 in X, 0.4 in Z, set Operation to _Split_, set Working Plane to _Front(X-Z)_, set X to 0.8 & Z to 0.4, select two edges, click _Delta_ button.
 
 ![Split](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_21.png)
 
@@ -54,7 +54,7 @@ _You can see Before and after of the two examples described above._
 
 This operation will duplicate geometry according to which operator is chosen.
 
-_Example 1_: Duplicate selected geometry 3 units at 78 degrees in front view, set Operation to _Duplicate Geometry_, set working plane to _Front(XZ)_, set Distance to 3 & Angle to 78, click _Direction_ button.
+_Example 1_: Duplicate selected geometry 3 units at 78 degrees in front view, set Operation to _Duplicate Geometry_, set working plane to _Front(X-Z)_, set Distance to 3 & Angle to 78, click _Direction_ button.
 
 ![Duplicate Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_22.png)
 
@@ -64,7 +64,7 @@ _You can see Before and After states of a Duplication._
 
 This operation will extrude geometry, not just the vertices as with Extrude Vertex, but faces and edges as well.
 
-_Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation to _Extrude Geometry_, set Working Plane to _Front(XZ)_, set X, Y & Z to 1,0.5,0.6 respectively, click _Delta_ button.
+_Example 1_: Extrude selected face 1 in X, 0.5 in Y and 0.6 in Z, set Operation to _Extrude Geometry_, set Working Plane to _Front(X-Z)_, set X, Y & Z to 1,0.5,0.6 respectively, click _Delta_ button.
 
 ![Extrude Geometry](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_23.png)
 
