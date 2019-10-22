@@ -34,7 +34,11 @@ The button on the right is **Cursor To Pivot**, it will locate the 3D Cursor to 
 
 The PP cannot be used to move geometry, it was decided that there are already sufficient methods of doing this in Blender.
 
-Underneath you will see the **Scale Distance** & **System Distance** Inputs, System Distance is merely a copy of _Distance_ from the PDT Design Section. This an be set by a variety of methods, one of which is to select two vertices and then use the Set A/D 2D Tool, found in PDT Design. There are circumstances where you know that a dimension in the model, lets say two vertices measure 14.3 units and you know that either a section, or the whole mesh needs scaling so this dimension becomes 16.2. Instead of you having to work out the scale factor, you can merely type 16.2 into _Scale Distance_ and the system will calculate the scales for you, in this case; **1.14085**. Should you only want to scale in one axis, set the other two to 1.
+### Setting Scales by Tow Measures:
+
+Underneath you will see the **Scale Distance** & **System Distance** Inputs, _System Distance_ is merely a copy of _Distance_ from the **PDT Design** Section. This can be set by a variety of methods, one of which is to select two vertices and then use the Set A/D 2D Tool, found in PDT Design, or you can just type a value in.
+
+There are circumstances where you know that a dimension in the model, lets say two vertices measure 14.3 units and that is wrong. You know that either a section, or the whole mesh needs scaling so this dimension becomes 16.2. Instead of you having to work out the scale factor yourself, you can merely type 16.2 into _Scale Distance_ ,having set _System Distance_ to 14.3 and the system will calculate the scales for you, in this case; **1.14085**. Should you only want to scale in one axis, set the other two to 1.
 
 ### Read & Write PP to Object:
 
