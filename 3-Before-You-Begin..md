@@ -44,6 +44,6 @@ Setting the _Operation_ mode determines what the buttons below this command actu
 
 Below is a table showing which Options are available in which Modes, including Edit, or Object modes in Blender:
 
-![Available Modes](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_3.png)
+![Available Modes](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_4.png)
 
 Note! Only Edit and Object Modes are supported by PDT at present.
