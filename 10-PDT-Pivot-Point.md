@@ -34,7 +34,7 @@ The button on the right is **Cursor To Pivot**, it will locate the 3D Cursor to 
 
 The PP cannot be used to move geometry, it was decided that there are already sufficient methods of doing this in Blender.
 
-### Setting Scales by Tow Measures:
+### Setting Scales by Two Measures:
 
 Underneath you will see the **Scale Distance** & **System Distance** Inputs, _System Distance_ is merely a copy of _Distance_ from the **PDT Design** Section. This can be set by a variety of methods, one of which is to select two vertices and then use the Set A/D 2D Tool, found in PDT Design, or you can just type a value in.
 
