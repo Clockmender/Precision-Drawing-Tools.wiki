@@ -52,6 +52,6 @@ You can then read back this information to place the PP using the ** PP Read** b
 
 _Confirmation is Required for the Write Operation._
 
-![Pivot Point 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_4.png)
+![Pivot Point 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_5.png)
 
 _This is the custom property stored against the Object._
