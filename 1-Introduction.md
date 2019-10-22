@@ -17,3 +17,7 @@ CAD modellers would virtually never trace off a previous drawing, or photograph 
 Traditional CAD Designers (I am using the term "CAD" for what is considered to be Computer Aided Design, products like SolidWorks, AutoCAD, MicroStation, etc.) tend to make an accurate flat loop, like the front of a bracket, or wall of a building , then extrude, or "loft" this into a 3D mesh. It has long been considered that this approach leads to more accurate models that could, for example, be used in 3D printing.
 
 PDT aims to introduce this method of working into Blender, for the benefit and inclusion of all genres of CAD Designers and to augment the tools for the Polygon Modeller. It has been developed by a former Mechanical Design Engineer with many years experience in drawing offices, using hand drawing and CAD techniques.
+
+### Nomenclature:
+
+There is also the situation where CAD Designers and Polygon Modellers use different terms, like _Absolute_ versus _World_ coordinates, _Delta_ versus _Incremental_, _Directional_ versus _Polar_. Primitives themselves are also named differently, _Vertices, Edges & Faces_ versus _Points, Lines & Polygons_ - PDT takes care of this by providing a file that users can edit to input their own terms, including their own languages.
