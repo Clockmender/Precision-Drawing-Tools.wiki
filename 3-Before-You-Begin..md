@@ -8,9 +8,9 @@
 
 The first thing to establish is the **Working Plane**, here a number of choices are available:
 
-1) **Front** - Uses Global X and Z axes, if you want to work from the Back view, the working plane is also this as the axes remain the same.
-2) **Top** - Uses Global X and Y axes, if you want to work from the Bottom view, the working plane is also this as the axes remain the same.
-3) **Right** - Uses Global Y and Z axes, if you want to work from the Left view, the working plane is also this as the axes remain the same.
+1) **Front(XZ)** - Uses Global X and Z axes, if you want to work from the Back view, the working plane is also this as the axes remain the same.
+2) **Top(XY** - Uses Global X and Y axes, if you want to work from the Bottom view, the working plane is also this as the axes remain the same.
+3) **Right(YZ)** - Uses Global Y and Z axes, if you want to work from the Left view, the working plane is also this as the axes remain the same.
 4) **View** - This uses axes relative to your screen, no matter how the 3D View is rotated, X is always view-horizontal, Y is always view-vertical and Z is always view-depth.
 
 ![Working Plane](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_1.png)
