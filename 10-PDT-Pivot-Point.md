@@ -34,6 +34,8 @@ The button on the right is **Cursor To Pivot**, it will locate the 3D Cursor to 
 
 The PP cannot be used to move geometry, it was decided that there are already sufficient methods of doing this in Blender.
 
+Underneath you will see the **Scale Distance** & **System Distance** Inputs, System Distance is merely a copy of _Distance_ from the PDT Design Section. This an be set by a variety of methods, one of which is to select two vertices and then use the Set A/D 2D Tool, found in PDT Design. There are circumstances where you know that a dimension in the model, lets say two vertices measure 14.3 units and you know that either a section, or the whole mesh needs scaling so this dimension becomes 16.2. Instead of you having to work out the scale factor, you can merely type 16.2 into _Scale Distance_ and the system will calculate the scales for you, in this case; **1.14085**. Should you only want to scale in one axis, set the other two to 1.
+
 ### Read & Write PP to Object:
 
 You can write the PP location to the **Object** using the **PP Write** button, these are stored in the form a _Custom Property_, you will be required to confirm this, clicking OK on the popup accepts this operation, moving your cursor off the confirm dialogue cancels the operation. This facility allows you to store a PP location, easily readable, against each object, this could be, for example, the rotational centre of a hydraulic cylinder for example, where you do not want this location to also be the object origin point.
