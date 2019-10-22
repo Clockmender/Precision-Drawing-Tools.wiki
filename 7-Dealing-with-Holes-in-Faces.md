@@ -1,3 +1,5 @@
+### Introduction:
+
 This section will look at some alternative ways of dealing with holes in surface. In Blender, holes are generally dealt with by using boolean modifiers, or boolean operations in Edit mode. These result in many quad, or tri faces on what is essentially a flat surface. CAD Designers would traditionally want a flat complex face to be an Ngon, since Sub-Division modifiers would not be used for this type of modelling.
 
 Alternative methods include using 2D curve surface, where any internal faces are treated as holes. The disadvantage of this system is that to include these in a vertex mesh they must first be converted to meshes, resulting in many tris on the flat face, again causing problems because these cannot be bevelled.
