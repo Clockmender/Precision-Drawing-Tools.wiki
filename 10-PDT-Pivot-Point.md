@@ -40,6 +40,8 @@ Underneath you will see the **Scale Distance** & **System Distance** Inputs, _Sy
 
 There are circumstances where you know that a dimension in the model, lets say two vertices measure 14.3 units and that is wrong. You know that either a section, or the whole mesh needs scaling so this dimension becomes 16.2. Instead of you having to work out the scale factor yourself, you can merely type 16.2 into _Scale Distance_ ,having set _System Distance_ to 14.3 and the system will calculate the scales for you, in this case; **1.14085**. Should you only want to scale in one axis, set the other two to 1.
 
+You would then select the required geometry, set the position of the PP and use the PP **Scale** button.
+
 ### Read & Write PP to Object:
 
 You can write the PP location to the **Object** using the **PP Write** button, these are stored in the form a _Custom Property_, you will be required to confirm this, clicking OK on the popup accepts this operation, moving your cursor off the confirm dialogue cancels the operation. This facility allows you to store a PP location, easily readable, against each object, this could be, for example, the rotational centre of a hydraulic cylinder for example, where you do not want this location to also be the object origin point.
