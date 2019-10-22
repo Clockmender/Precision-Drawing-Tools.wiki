@@ -35,4 +35,4 @@ Here is another example of a holed surface using PDT techniques:
 
 ![Holes 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_4.png)
 
-_Count the Faces!_
+_Count the Faces! - 49 holes, 3 faces on the front and 3 on the back._
