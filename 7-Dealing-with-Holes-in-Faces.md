@@ -19,7 +19,7 @@ Below is an example of a 2D curve surface, with the settings shown to make it a 
 
 ![Holes 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_2.png)
 
-These curve surface can then be placed in front of a mesh object to make a face, but this will require Align tools in awkward rotational angles, something we have not released yet. the proviso on this is that you can never _Apply_ the rotations used, but that is no hardship.
+These curve surface can then be placed in front of a mesh object to make a face, but this will require Align tools in awkward rotational angles, something we have not released yet. The proviso on this is that you can never _Apply_ the rotations used, but that is no hardship.
 
 Below is what this looks like if converted to a mesh, producing totally unsuitable topology for precision modelling, or even bevelling:
 
