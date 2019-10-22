@@ -65,3 +65,18 @@ _Command was **sd0.2,,** a new edge has been created and topological integrity p
 In all cases the edges are split in two and then new vertex/vertices from these operations are then moved according to the command parameters. If you select such a combination of edges as to make a face, an error message is returned and the operation cancelled as this will, in all likelihood, result in bad topology.
 
 Note! Obviously unworkable commands like **da1,3,4** (duplicate geometry to an absolute location, resulting in all duplicate vertices having the same location) will quite reasonably result in an error message.
+
+### Maths Mode:
+
+Maths function ("M" primary letter) enable maths calculations to be input into other input boxes in PDT Design, so for example if you want to set the X input to **1.2 * Sine(54)**, that can be done. Additional Second Letters are introduced for this function, namely:
+
+* X - send output to X Coord.
+* Y - send output to Y Coord.
+* Z - send output to Z Coord.
+* D - send output to Distance.
+* A - send output to Angle.
+* P - send output to Percent.
+
+So, in the option quoted above, a command of **mx(1.2*sin(radians(54)))** results in the X coord being set to **0.97082**:
+
+![Command Line 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_3.png)
