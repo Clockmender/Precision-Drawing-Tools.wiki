@@ -79,4 +79,4 @@ Maths function ("M" primary letter) enable maths calculations to be input into o
 
 So, in the option quoted above, a command of **mx(1.2*sin(radians(54)))** results in the X coord being set to **0.97082**:
 
-![Command Line 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_3.png)
+![Command Line 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_4.png)
