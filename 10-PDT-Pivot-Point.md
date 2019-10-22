@@ -6,6 +6,8 @@ _Here the pivot point has been placed relative to the selected vertex._
 
 ### Operations:
 
+Most operations only work in **Edit** Mode, so these are greyed out if you are in any other mode.
+
 Starting from the top, the first row is the **Show Pivot** button with three inputs alongside.
 
 To show the PP, click the **Show** button, to remove it press **Hide** button, Show will change to Hide when PP is displayed.
