@@ -2,6 +2,8 @@ This section will look at some alternative ways of dealing with holes in surface
 
 Alternative methods include using 2D curve surface, where any internal faces are treated as holes. The disadvantage of this system is that to include these in a vertex mesh they must first be converted to meshes, resulting in many tris on the flat face, again causing problems because these cannot be bevelled.
 
+### PDT Approach to Holes:
+
 In PDT, we have adopted a new approach of cutting the front face into as few Ngons as possible to accommodate holes. This is still not ideal and two other options are being advocated:
 
 * Allow holes in faces as they are in 2D curve surfaces and CAD software packages.
