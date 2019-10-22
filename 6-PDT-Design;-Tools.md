@@ -139,4 +139,4 @@ _The image shows two Before and Afters, in the bottom set Use Vertices was check
 
 _Another Before and After, you can see the settings used to produce this._
 
-Tip! Use **even** number of segments will result in better topology (no tris) the three bevels meet at 90 offsets.
+Tip! Using an **even** number of segments will result in better topology (no tris) where three bevels meet at 90 offsets.
