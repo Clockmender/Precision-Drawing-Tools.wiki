@@ -6,7 +6,7 @@ This section deals with the View Control section of PDT, this menu uses its own 
 
 ### Rotate Absolute:
 
-This button will rotate the view using absolute rotational values as set in the three inputs underneath. These are X, Y & Z rotations and should be entered as degrees, not radians. Rotations of 0,0,0 is the same as Blender _Top_ view.
+This button will rotate the view using absolute rotational values as set in the three inputs underneath. These are X, Y & Z rotations and should be entered as degrees, not radians. A rotation of 0,0,0 is the same as Blender _Top_ view.
 
 Uses: X Rot, Y Rot & Z Rot.
 
