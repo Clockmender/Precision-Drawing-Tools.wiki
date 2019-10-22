@@ -1,4 +1,4 @@
-This section deals with the PDT Command Line, a system whereby PDT Operations & Tools can be entered s keyed text rather than using the buttons and input boxes.
+This section deals with the PDT Command Line, a system whereby PDT Operations & Tools can be entered as keyed text rather than using the buttons and input boxes.
 
 The Menu:
 
