@@ -25,4 +25,4 @@ Below is what this looks like if converted to a mesh, producing totally unsuitab
 
 ![Holes 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_3.png)
 
-_This object has 146 faces, versus only three curves for the donor 2D curve surface._
+_This object has 146 faces, versus only 3 curves for the donor 2D curve surface._
