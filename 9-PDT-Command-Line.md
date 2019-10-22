@@ -64,3 +64,4 @@ _Command was **sd0.2,,** a new edge has been created and topological integrity p
 
 In all cases the edges are split in two and then new vertex/vertices from these operations are then moved according to the command parameters. If you select such a combination of edges as to make a face, an error message is returned and the operation cancelled as this will, in all likelihood, result in bad topology.
 
+Note! Obviously unworkable commands like **da1,3,4** (duplicate geometry to an absolute location, resulting in all duplicate vertices having the same location) will quite reasonably result in an error message.
