@@ -36,3 +36,31 @@ For example, key ALT+P first then the command, with a “watcher” routine to s
 
 A command of **cp30** will place the cursor 30% of the way between two selected vertices for example. Error messages will tell you if your command is not a valid option, or if you do not have sufficient vertices/objects selected, or if you do not have sufficient values in your command. For example, **d** options (delta) require three values separated by two commas, **p** options require only one value. Mathematical Expressions are not evaluated in this way. In other cases, all missing values, or invalid values are converted to 0.
 
+**Pivot Point** Commands, like cursor commands, will use the _Plane_ setting for commands related to distance and angle and also will use the Mode setting of either Current, or Selected. This setting related to whether incremental cursor changes are relative to the current position of the cursor, or the Active vertex.
+
+A command of **pd,,1.5** will place the Pivot Point 1.5 in Z above the Active vertex.
+
+**Grab** commands will move selected objects, or vertices by the values input, so if _Plane_ is set to View and the command is **gi1.5,38.75** the selection will be moved a distance of 1.5 at 38.75 degrees to the view’s horizontal axis and in line with the views orientation to your screen.
+
+**New Vertex** commands will place a new vertex as described by the values, so **na1.5,,1.2** will place a new vertex at Absolute (Global if you prefer) X = 1.5, Y = 0 , Z = 1.2.
+
+**Extrude Vertices** commands will only extrude the selected vertices, not their associated edges, or faces. A command of **vd,3,** will extrude the selected vertices 0 in X, 3 in Y and 0 in Z.
+
+**Duplicate Geometry** commands will duplicate the selected geometry. A command of **dd,5,** will duplicate the selected geometry 0 in X, 5 in Y and 0 in Z.
+
+**Extrude Geometry** commands will extrude the selected geometry, edges and faces included. A command of **ed1,3,2** will extrude the selected geometry 1 in X, 3 in Y and 2 in Z.
+
+**Split** commands can be operated in a number of geometry situations, so for example, if you want to split a Face like this:
+
+![Command Line 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_2.png)
+
+_Image showing the new vertex inserted 25% of the way along the edge using the command **sp25**._
+
+In this next scenario, we have split an extruded Face, producing an Ngon:
+
+![Command Line 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_3.png)
+
+_Command was **sd0.2,,** a new edge has been created and topological integrity preserved._
+
+In all cases the edges are split in two and then new vertex/vertices from these operations are then moved according to the command parameters. If you select such a combination of edges as to make a face, an error message is returned and the operation cancelled as this will, in all likelihood, result in bad topology.
+
