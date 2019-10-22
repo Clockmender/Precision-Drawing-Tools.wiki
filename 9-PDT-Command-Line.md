@@ -38,7 +38,9 @@ A command of **cp30** will place the cursor 30% of the way between two selected 
 
 **Pivot Point** Commands, like cursor commands, will use the _Plane_ setting for commands related to distance and angle and also will use the Mode setting of either Current, or Selected. This setting related to whether incremental cursor changes are relative to the current position of the cursor, or the Active vertex.
 
-A command of **pd,,1.5** will place the Pivot Point 1.5 in Z above the Active vertex.
+A command of **pi1,135** will place the Pivot Point 1m at 2135 degrees from the Active vertex.
+
+![Command Line 6](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_6.png)
 
 **Grab** commands will move selected objects, or vertices by the values input, so if _Plane_ is set to View and the command is **gi1.5,38.75** the selection will be moved a distance of 1.5 at 38.75 degrees to the view’s horizontal axis and in line with the views orientation to your screen.
 
