@@ -135,6 +135,6 @@ Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, 
 
 _The image shows two Before and Afters, in the bottom set Use Vertices was checked, in the top set it was not, this is how to fillet edges._
 
-![Fillet 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_18.png)
+![Fillet 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_24.png)
 
 _Another Before and After, you can see the settings used to produce this._
