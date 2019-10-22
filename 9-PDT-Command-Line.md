@@ -81,7 +81,7 @@ So, in the option quoted above, a command of **mx(1.2*sin(radians(54)))** result
 
 ![Command Line 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_4.png)
 
-Alternatively a command of **md4*sqrt(2)** results in the Distance input being set to **md4*sqrt(2)**:
+Alternatively a command of **md4*sqrt(2)** results in the Distance input being set to **5.65685**:
 
 ![Command Line 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_5.png)
 
