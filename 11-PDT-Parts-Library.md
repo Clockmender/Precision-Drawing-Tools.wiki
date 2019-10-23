@@ -35,6 +35,7 @@ The principle of operation is therefore:
 * Place the 3D cursor where you want the objects to be located.
 * Enter any required search criteria, to narrow the list shown in the selector.
 * Select the type to work with; Objects, Collections, or materials.
+* Select the required object, collection, or material.
 * Click either _Append_, or _Link_.
 
 At the moment, if you bring in a collection, ALL objects in that collection are placed at the cursor location. The purpose of this is to bring in complex models and assume that they will be placed “as one” at the cursor location, this also assumes that they were built as a number of objects with a shared origin in the library.
