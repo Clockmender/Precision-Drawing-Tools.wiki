@@ -27,7 +27,7 @@ This example has been executed from the PDT Command Line sections.
 * Duplicate first Vertex 150 in X 100 in Z – Command _dd150,,100_
 * Extrude 100 at 180 degrees – Command _ei100,180_
 * Intersect Corner – **Operation** = _Move_, All/Active Selected, click **Intersect**
-* Extrude 100 in Y – Command – _ei100,90_ View set to Top
+* Extrude 100 in Y – Command – _ei100,90_ Working Plane set to _Top(X-Y)_
 * Bevel Corner – Blender Command Bevel, 25mm
 * Offset Edges 2.5 – Offset Edges Extrude Command.
 
