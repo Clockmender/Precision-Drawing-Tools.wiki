@@ -50,7 +50,7 @@ At the moment, if you bring in a collection, ALL objects in that collection are 
 
 The suggestion at this stage that materials can be imported and used on each object to which they are appropriate, it may be that many parts share a common material, in which case, using this approach does not result in many duplicate materials in the blend file.
 
-The final button will show the user in a popup the location of the parts library file, this is also printed to the console, if you are running Blender from a Terminal. This purpose of this is to make it easier to locate the parts library for editing. PDT ships with a very basic library file for users to edit as they wish.
+The final button will show the user in a popup the location of the parts library file, this is also printed to the console, if you are running Blender from a Terminal. This purpose of this is to make it easier to locate the parts library for editing.
 
 The library file can be opened in Blender and edited like any blend file to add your own objects, collections and materials.
 
