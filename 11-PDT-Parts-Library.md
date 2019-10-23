@@ -2,7 +2,9 @@ This is the menu for the Parts Library:
 
 ![Library 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_1.png)
 
-This module is in its infancy for releases up to 1.1.5 and is an attempt to organise a collection of parts, as objects, in a central repository. This library will consist of Objects, Collections and Materials. For now, these are placed in a holding blend file in Blender’s Scripts/Addons/clockworxpdt folder (the location of the PDT Add-on).
+This module is in its infancy for releases up to 1.1.5 and is an attempt to organise a collection of parts, as objects, in a central repository. This library will consist of Objects, Collections and Materials. For now, these are placed in a holding blend file in Blender’s:
+
+`Scripts/Addons/clockworxpdt` folder (the location of the PDT Add-on).
 
 ### Principles:
 
