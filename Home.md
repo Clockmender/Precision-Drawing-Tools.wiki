@@ -16,7 +16,7 @@ The general plan is to get this Blender Add-on fully tested and accepted into th
 * PDT Pivot Point
 * PDT Parts Library
 
-As of October 2019, we are designing and testing the following sections: **PDT Align**; a set of tools to Align geometry, **PDT 2D Draw**; a set of tools to produce 2D Drawings and **PDT Dimension**; a set of tools to Dimension either 2D drawings, or 3D models.
+As of October 2019, we are designing and building the following sections: **PDT Align**; a set of tools to Align geometry, **PDT 2D Draw**; a set of tools to produce 2D Drawings and **PDT Dimension**; a set of tools to Dimension either 2D drawings, or 3D models.
 
 This part was made using **PDT Design**, with materials Appended from **PDT Parts Library**:
 
