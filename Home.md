@@ -21,3 +21,9 @@ As of October 2019, we are designing and building the following sections: **PDT 
 This part was made using **PDT Design**, with materials Appended from **PDT Parts Library**:
 
 ![Introduction 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_intro_2.png)
+
+This is an example of the proposed 2D draughting section, only a simple drawing to show the principles:
+
+![2D Draughting](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_twod_1.jpg)
+
+Dimensioning in this image was done with MeasureIt, this needs some "tweaks" to bring it in line with draughting standards, like gals between dimension lines and object.
