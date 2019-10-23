@@ -24,7 +24,7 @@ Most of the accuracy of this model would be either impossible, or so very compli
 
 * Duplicate first Vertex 150 in X 100 in Z – Command _dd150,,100_
 * Extrude 100 at 180 degrees – Command _ei100,180_
-* Intersect Corner – Operation = Move, All/Active Selected, click Intersect
+* Intersect Corner – **Operation** = _Move_, All/Active Selected, click **Intersect**
 * Extrude 100 in Y – Command – _ei100,90_ View set to Top
 * Bevel Corner – Blender Command Bevel, 25mm
 * Offset Edges 2.5 – Offset Edges Extrude Command.
@@ -43,7 +43,7 @@ Most of the accuracy of this model would be either impossible, or so very compli
 
 Then simply extrude the two front face corners level with the cursor in X and then selected vertices to make the faces with F key.
 
-This model is accurate to dimensions, draught angles and corner radii. All the command line inputs could be replaced by using the Operation options and Command buttons instead.
+This model is accurate to dimensions, draught angles and corner radii. All the command line inputs could be replaced by using the **Operation** options and **Command** buttons instead.
 
 Optionally, to improve topology, one could rationalise the top faces to this:
 
@@ -61,7 +61,7 @@ We now want to make it longer along the angle at which it lies, by a known amoun
 
 ![Examples 8](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_8.png)
 
-You can see the angle was 9.9935 degrees, we then input the distance we require in the Dis input box, set Operation to Move and click the Direction command to get this:
+You can see the angle was 9.9935 degrees, we then input the distance we require in the _Distance_ input box, set **Operation** to _Move_ and click the **Direction** command to get this:
 
 ![Examples 9](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_9.png)
 
