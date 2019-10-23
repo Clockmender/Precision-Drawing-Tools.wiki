@@ -24,7 +24,7 @@ The Parts Libraries can be located wherever you want them on your system. The lo
 
 ![Library 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_4.png)
 
-You can either type in the location and name of the file, or click the _Folder_ icon and use Blender file select tools to navigate to your file. The Selctors in PDT are then automatically updated with your file's objects, collections and materials, subject to any search criteria. this can be changed at any time in your session to access data from another library file.
+You can either type in the location and name of the file, or click the _Folder_ icon and use Blender file select tools to navigate to your file. The Selectors in PDT are then automatically updated with your file's objects, collections and materials, subject to any search criteria. this can be changed at any time in your session to access data from another library file.
 
 ### The Options are:
 
