@@ -26,4 +26,4 @@ This is an example of the proposed 2D draughting section, only a simple drawing 
 
 ![2D Draughting](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_twod_1.jpg)
 
-Dimensioning in this image was done with MeasureIt, this needs some "tweaks" to bring it in line with draughting standards, like gals between dimension lines and object.
+Dimensioning in this image was done with MeasureIt, this needs some "tweaks" to bring it in line with draughting standards, like gals between dimension lines and object (these were manually edited to show the gaps).
