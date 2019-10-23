@@ -18,6 +18,14 @@ PDT Parts Library uses the same method to store, recall and place parts at the c
 
 This shows the Parts Library Menu and some sample parts brought in by either Appending, or Linking.
 
+### Parts Library File:
+
+The Parts Libraries can eb located wherever you want them on your system. The location of your file, a normal Blender blend file, is set in the PDT Add-on Preference (User Preferences => Add-ons Tab):
+
+![Library 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_2.png)
+
+You can either type in the location and name of the file, or click the _Folder_ icon and use Blender file select tools to navigate to your file. The Selctors in PDT are then automatically updated with your file's objects, collections and materials, subject to any search criteria. this can be changed at any time in your session to access data from another library file.
+
 ### The Options are:
 
 **Append** – this will append the chosen Object, Collection, or Material from the library into your current blend file.
