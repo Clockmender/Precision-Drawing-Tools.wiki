@@ -20,7 +20,7 @@ This shows the Parts Library Menu and some sample parts brought in by either App
 
 ### Parts Library File:
 
-The Parts Libraries can eb located wherever you want them on your system. The location of your file, a normal Blender blend file, is set in the PDT Add-on Preference (User Preferences => Add-ons Tab):
+The Parts Libraries can be located wherever you want them on your system. The location of your file, a normal Blender blend file, is set in the PDT Add-on Preference (User Preferences => Add-ons Tab):
 
 ![Library 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_4.png)
 
