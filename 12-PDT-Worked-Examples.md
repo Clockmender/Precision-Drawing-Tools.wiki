@@ -12,20 +12,20 @@ Most of the accuracy of this model would be either impossible, or so very compli
 
 **Stage 1:**
 
-* Place Vertex at 0,0,0 – Command na,,
-* Extrude 20 at 0 degrees – Command ei20, View set to Front
-* Place Cursor at fillet radius centre. – Command ci22.5,90
+* Place Vertex at 0,0,0 – Command _na,,_
+* Extrude 20 at 0 degrees – Command _ei20_, View set to Front
+* Place Cursor at fillet radius centre. – Command _ci22.5,90_
 * Spin 85 Degrees – Blender Spin -85 degrees
-* Extrude 50 at 85 degrees – Command ei50,85
+* Extrude 50 at 85 degrees – Command _ei50,85_
 
 ![Examples 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_2.png)
 
 **Stage 2:**
 
-* Duplicate first Vertex 150 in X 100 in Z – Command dd150,,100
-* Extrude 100 at 180 degrees – Command ei100,180
+* Duplicate first Vertex 150 in X 100 in Z – Command _dd150,,100_
+* Extrude 100 at 180 degrees – Command _ei100,180_
 * Intersect Corner – Operation = Move, All/Active Selected, click Intersect
-* Extrude 100 in Y – Command – ei100,90 View set to Top
+* Extrude 100 in Y – Command – _ei100,90_ View set to Top
 * Bevel Corner – Blender Command Bevel, 25mm
 * Offset Edges 2.5 – Offset Edges Extrude Command.
 
@@ -34,20 +34,35 @@ Most of the accuracy of this model would be either impossible, or so very compli
 **Stage 3:**
 
 * Spin in Top View – Blender Spin Command, 62.5 degrees
-* Extrude 47.5 at 27.5 degrees – Command ei47.5,27.5
+* Extrude 47.5 at 27.5 degrees – Command _ei47.5,27.5_
 * Spin in Top View – Blender Spin Command, 27.5 degrees
-* Extrude 30 at 0 degrees – Command ei30,
+* Extrude 30 at 0 degrees – Command _ei30_,
 * Complete highlighted faces using standard Blender techniques to get this:
 
-![Examples 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_5.png)
+![Examples 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_5.png)
 
-I simply extruded the two front face corners level with the cursor in X and then selected vertices to make the faces with F key.
+Then simply extrude the two front face corners level with the cursor in X and then selected vertices to make the faces with F key.
 
 This model is accurate to dimensions, draught angles and corner radii. All the command line inputs could be replaced by using the Operation options and Command buttons instead.
 
 Optionally, to improve topology, one could rationalise the top faces to this:
 
-![Examples 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_6.png)
+![Examples 6](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_6.png)
 
-It would depend on what I wanted to do ultimately with the top faces, like maybe cut holes in them.
+It would depend on what we wanted to do ultimately with the top faces, like maybe cut holes in them.
 
+### Example 2:
+
+Take this mesh, we have no idea at what angle the mesh lies, since it was drawn to a delta measurement not a directional measurement:
+
+![Examples 7](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_7.png)
+
+We now want to make it longer along the angle at which it lies, by a known amount, so we first use the _Set A/S 2D_ tool to set the angle:
+
+![Examples 8](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_8.png)
+
+You can see the angle was 9.9935 degrees, we then input the distance we require in the Dis input box, set Operation to Move and click the Direction command to get this:
+
+![Examples 9](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_9.png)
+
+You can see the selected vertices have been moved exactly 3000mm at exactly 9.9935 degrees. This is one of the main reasons why PDT exists, to do just this type of precise alteration of geometry.
