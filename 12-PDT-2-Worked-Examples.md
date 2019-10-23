@@ -15,7 +15,7 @@ Most of the accuracy of this model would be either impossible, or so very compli
 This example has been executed from the PDT Command Line sections.
 
 * Place Vertex at 0,0,0 – Command _na,,_
-* Extrude 20 at 0 degrees – Command _ei20_, View set to Front
+* Extrude 20 at 0 degrees – Command _ei20_, Working Plane set to _Front(X-Z)_
 * Place Cursor at fillet radius centre. – Command _ci22.5,90_
 * Spin 85 Degrees – Blender Spin -85 degrees
 * Extrude 50 at 85 degrees – Command _ei50,85_
