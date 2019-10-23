@@ -12,6 +12,8 @@ Most of the accuracy of this model would be either impossible, or so very compli
 
 **Stage 1:**
 
+This example has been executed from the PDT Command Line sections.
+
 * Place Vertex at 0,0,0 – Command _na,,_
 * Extrude 20 at 0 degrees – Command _ei20_, View set to Front
 * Place Cursor at fillet radius centre. – Command _ci22.5,90_
