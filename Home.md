@@ -1,6 +1,6 @@
 ## Welcome to the Precision-Drawing-Tools (PDT) Wiki.
 
-![Introduction](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_intro_1.png)
+![Introduction 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_intro_1.png)
 
 This is the home of PDT on GitHub, much more work needs to be done over the coming months, particularly with this Wiki.
 
@@ -17,3 +17,7 @@ The general plan is to get this Blender Add-on fully tested and accepted into th
 * PDT Parts Library
 
 As of October 2019, we are designing and testing the following sections: **PDT Align**; a set of tools to Align geometry, **PDT 2D Draw**; a set of tools to produce 2D Drawings and **PDT Dimension**; a set of tools to Dimension either 2D drawings, or 3D models.
+
+This part was made using **PDT Design**, with materials Appended from **PDT Parts Library**:
+
+![Introduction 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_intro_2.png)
