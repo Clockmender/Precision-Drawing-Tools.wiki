@@ -39,7 +39,7 @@ Most of the accuracy of this model would be either impossible, or so very compli
 * Extrude 30 at 0 degrees – Command ei30,
 * Complete highlighted faces using standard Blender techniques to get this:
 
-![Examples 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_4.png)
+![Examples 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_5.png)
 
 I simply extruded the two front face corners level with the cursor in X and then selected vertices to make the faces with F key.
 
@@ -47,7 +47,7 @@ This model is accurate to dimensions, draught angles and corner radii. All the c
 
 Optionally, to improve topology, one could rationalise the top faces to this:
 
-![Examples 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_5.png)
+![Examples 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_6.png)
 
 It would depend on what I wanted to do ultimately with the top faces, like maybe cut holes in them.
 
