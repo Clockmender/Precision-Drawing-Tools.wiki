@@ -1,6 +1,6 @@
 This is the menu for the Parts Library:
 
-![Library 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_1.png)
+![Library 1](./wiki-images/pdt_library_1.png)
 
 This module is in its infancy for releases up to and including 1.1.5 and is an attempt to organise a collection of parts, as objects, in a central repository. This library will consist of Objects, Collections and Materials. For now, these are placed in a holding blend file in Blender’s:
 
@@ -14,7 +14,7 @@ The plan is to expand the system so users can send objects, or collections, or m
 
 PDT Parts Library uses the same method to store, recall and place parts at the cursor location:
 
-![Library 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_2.png)
+![Library 2](./wiki-images/pdt_library_2.png)
 
 This shows the Parts Library Menu and some sample parts brought in by either Appending, or Linking.
 
@@ -22,7 +22,7 @@ This shows the Parts Library Menu and some sample parts brought in by either App
 
 The Parts Libraries can be located wherever you want them on your system. The location of your file, a normal Blender blend file, is set in the PDT Add-on Preference (User Preferences => Add-ons Tab):
 
-![Library 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_4.png)
+![Library 4](./wiki-images/pdt_library_4.png)
 
 You can either type in the location and name of the file, or click the _Folder_ icon and use Blender file select tools to navigate to your file. The Selectors in PDT are then automatically updated with your file's objects, collections and materials, subject to any search criteria. this can be changed at any time in your session to access data from another library file.
 
@@ -56,7 +56,7 @@ The library file can be opened in Blender and edited like any blend file to add 
 
 Here is an example of a series of engines that are used in many different bikes, trikes and three-wheelers, these have been Appended from the library file to a working blend file, then the materials assigned:
 
-![Library 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_library_3.png)
+![Library 3](./wiki-images/pdt_library_3.png)
 
 Each engine is modelled at a set of individual objects, organised as collections in the library blend file. All individual objects in each collection share a common origin point so they can be placed in the correct relative location.
 

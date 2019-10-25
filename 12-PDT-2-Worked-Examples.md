@@ -2,7 +2,7 @@
 
 This first one may not look too remarkable, except that it is totally accurate to dimensions, not approximately, taken from tracing a reference image.
 
-![Examples 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_1.png)
+![Examples 1](./wiki-images/pdt_examples_1.png)
 
 The draught angles on this half-casting are exactly 5 degrees, the length of sides between the radii are exactly to a dimension. All intersect points of faces have been placed accurately using PDT, not guessed from a zoomed in view. All fillets are exactly to a dimension and exactly in the right place.
 
@@ -20,7 +20,7 @@ This example has been executed from the PDT Command Line section.
 * Spin 85 Degrees – Blender Spin -85 degrees
 * Extrude 50 at 85 degrees – Command _ei50,85_
 
-![Examples 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_2.png)
+![Examples 2](./wiki-images/pdt_examples_2.png)
 
 **Stage 2:**
 
@@ -31,7 +31,7 @@ This example has been executed from the PDT Command Line section.
 * Bevel Corner – Blender Command Bevel, 25mm
 * Offset Edges 2.5 – Offset Edges Extrude Command.
 
-![Examples 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_3.png)
+![Examples 3](./wiki-images/pdt_examples_3.png)
 
 **Stage 3:**
 
@@ -41,7 +41,7 @@ This example has been executed from the PDT Command Line section.
 * Extrude 30 at 0 degrees – Command _ei30_,
 * Complete highlighted faces using standard Blender techniques to get this:
 
-![Examples 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_5.png)
+![Examples 5](./wiki-images/pdt_examples_5.png)
 
 Then simply extrude the two front face corners level with the cursor in X and then selected vertices to make the faces with F key.
 
@@ -49,7 +49,7 @@ This model is accurate to dimensions, draught angles and corner radii. All the c
 
 Optionally, to improve topology, one could rationalise the top faces to this:
 
-![Examples 6](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_6.png)
+![Examples 6](./wiki-images/pdt_examples_6.png)
 
 It would depend on what we wanted to do ultimately with the top faces, like maybe cut holes in them.
 
@@ -57,14 +57,14 @@ It would depend on what we wanted to do ultimately with the top faces, like mayb
 
 Take this mesh, we have no idea at what angle the mesh lies, since it was drawn to a delta measurement not a directional measurement:
 
-![Examples 7](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_7.png)
+![Examples 7](./wiki-images/pdt_examples_7.png)
 
 We now want to make it longer along the angle at which it lies, by a known amount, so we first use the _Set A/S 2D_ tool to set the angle:
 
-![Examples 8](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_8.png)
+![Examples 8](./wiki-images/pdt_examples_8.png)
 
 You can see the angle was 9.9935 degrees, we then input the distance we require in the _Distance_ input box, set **Operation** to _Move_ and click the **Direction** command to get this:
 
-![Examples 9](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_examples_9.png)
+![Examples 9](./wiki-images/pdt_examples_9.png)
 
 You can see the selected vertices have been moved exactly 3000mm at exactly 9.9935 degrees. This is one of the main reasons why PDT exists, to do just this type of precise alteration of geometry.

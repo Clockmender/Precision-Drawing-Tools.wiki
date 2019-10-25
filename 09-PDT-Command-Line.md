@@ -2,7 +2,7 @@ This section deals with the PDT Command Line, a system whereby PDT Operations & 
 
 ### The Menu:
 
-![Command Line 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_1.png)
+![Command Line 1](./wiki-images/pdt_command_1.png)
 
 _Here the Cursor has been set with the command **cd-1.5,,** placing the cursor negative 1.5 in X from the selected vertex._
 
@@ -40,7 +40,7 @@ A command of **cp30** will place the cursor 30% of the way between two selected 
 
 A command of **pi1,135** will place the Pivot Point 1m at 135 degrees from the Active vertex.
 
-![Command Line 6](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_6.png)
+![Command Line 6](./wiki-images/pdt_command_6.png)
 
 **Grab** commands will move selected objects, or vertices by the values input, so if _Plane_ is set to View and the command is **gi1.5,38.75** the selection will be moved a distance of 1.5 at 38.75 degrees to the view’s horizontal axis and in line with the views orientation to your screen.
 
@@ -54,13 +54,13 @@ A command of **pi1,135** will place the Pivot Point 1m at 135 degrees from the A
 
 **Split** commands can be operated in a number of geometry situations, so for example, if you want to split a Face like this:
 
-![Command Line 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_2.png)
+![Command Line 2](./wiki-images/pdt_command_2.png)
 
 _Image showing the new vertex inserted 25% of the way along the edge using the command **sp25**._
 
 In this next scenario, we have split an extruded Face, producing an Ngon:
 
-![Command Line 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_3.png)
+![Command Line 3](./wiki-images/pdt_command_3.png)
 
 _Command was **sd0.2,,** a new edge has been created and topological integrity preserved._
 
@@ -81,9 +81,9 @@ Maths function ("M" primary letter) enable maths calculations to be input into o
 
 So, in the option quoted above, a command of **mx(1.2*sin(radians(54)))** results in the X coord being set to **0.97082**:
 
-![Command Line 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_4.png)
+![Command Line 4](./wiki-images/pdt_command_4.png)
 
 Alternatively a command of **md4*sqrt(2)** results in the Distance input being set to **5.65685**:
 
-![Command Line 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_command_5.png)
+![Command Line 5](./wiki-images/pdt_command_5.png)
 

@@ -18,11 +18,11 @@ Installation should only be carried out in accordance with standard Blender Add-
 
 Search for PDT in the Add-ons by typing _pdt_ into the search box.
 
-![Enable PDT](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_install_1.png)
+![Enable PDT](./wiki-images/pdt_install_1.png)
 
 Add-on will be displayed in the "N" (Ui) Panel of the 3D view under its own Tab as shown below:
 
-![UI Menus PDT](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_ui_menu_1.png)
+![UI Menus PDT](./wiki-images/pdt_ui_menu_1.png)
 
 Only one PDT menu (Design) is shown as expanded, by default all menus are expanded when the add-on is loaded.
 
@@ -30,7 +30,7 @@ Only one PDT menu (Design) is shown as expanded, by default all menus are expand
 
 All **Button labels**, **Input Descriptions** & **Messages** in PDT are stored in the file: _pdt_msg_strings.py_ You may edit this file to reflect any changes you want in button names, etc. but only edit the portion in quotes, **do not add any new lines, or delete any lines and do not change any of the PDT_ assignments at the start of each line**, for some options, alternatives have been suggested as shown below:
 
-![Edit Messages](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_msg_edit.png)
+![Edit Messages](./wiki-images/pdt_msg_edit.png)
 
 It is recommended that you save a backup of this file in a safe location on your computer before performing any edits.
 

@@ -13,7 +13,7 @@ In PDT, we have adopted a new approach of cutting the front face into as few Ngo
 
 Allowing holes would mean that certain functions, like sculpting would not be possible, so this type of face would be excluded from such functions.
 
-![Holes 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_1.png)
+![Holes 1](./wiki-images/pdt_holes_1.png)
 
 _You can see the front face is in fact two faces split across the hole._
 
@@ -21,18 +21,18 @@ The process was to remove the existing front face, draw the hole as a cylinder, 
 
 Below is an example of a 2D curve surface, with the settings shown to make it a filled surface:
 
-![Holes 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_2.png)
+![Holes 2](./wiki-images/pdt_holes_2.png)
 
 These curve surface can then be placed in front of a mesh object to make a face, but this will require Align tools in awkward rotational angles, something we have not released yet. The proviso on this is that you can never _Apply_ the rotations used, but that is no hardship.
 
 Below is what this looks like if converted to a mesh, producing totally unsuitable topology for precision modelling, or even bevelling:
 
-![Holes 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_3.png)
+![Holes 3](./wiki-images/pdt_holes_3.png)
 
 _This object has 146 faces, versus only 3 curves for the donor 2D curve surface._
 
 Here is another example of a holed surface using PDT techniques:
 
-![Holes 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_holes_4.png)
+![Holes 4](./wiki-images/pdt_holes_4.png)
 
 _Count the Faces! - 49 holes, 3 faces on the front and 3 on the back._

@@ -1,6 +1,6 @@
 The Menu for Operations:
 
-![Operations](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_1.png)
+![Operations](./wiki-images/pdt_design_1.png)
 
 This section of the menu deals with **Operations** and works with inputs from the **Variables** box.
 
@@ -42,7 +42,7 @@ _Example 1_: Place Cursor 1.6 units at -46.25 degrees from selected vertex in Fr
 
 _Example 2_: Move an Object(s) 2 units at 35.6 degrees in the Top View Pane. Set Plane to **Top(X-Y)**, set _Move_ Operation, set Distance to 2, set Angle to 35.6 - Selected Object(s) are moved at this offset relative to XY plane.
 
-![New Vertex](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_2.png)
+![New Vertex](./wiki-images/pdt_design_2.png)
 
 _Here a new vertex has been placed 1 unit in X and 1 unit in Z away from the selected vertex at the corner of the mesh, using the **Delta** Button, the new vertex is shown as Active._
 
@@ -72,7 +72,7 @@ _Example 1_: Place Cursor at Normal intersection of 1 vertex with two others - S
 
 _Example 2_: Move Active Object at Normal intersection of Active Object with two others - Select _Move_ Operation, select two objects representing a line, select third (active) object.
 
-![Normal Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_3.png)
+![Normal Intersection](./wiki-images/pdt_design_3.png)
 
 _Cursor placed at Normal Intersection._
 
@@ -90,7 +90,7 @@ _Example 1_: Place Cursor at the Centre of an Arc drawn through three vertices -
 
 _Example 2_: Move Active Object to the Centre of an Arc drawn through three vertices - Select _Move_ Operation, select three objects, Active object is moved to Arc Centre.
 
-![Arc Centre](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_4.png)
+![Arc Centre](./wiki-images/pdt_design_4.png)
 
 _Cursor Placed at Arc Centre of Selected Vertices._
 
@@ -112,11 +112,11 @@ _Example 1_: Place Cursor at the Intersection of two edges in the front view - S
 
 _Example 2_: Move Active Object to the Intersection of imaginary lines drawn through four objects in the Top view - Select _Move_ Operation, set _Working Plane_ to Top, select four objects, set Order, Active object is moved to Intersection.
 
-![Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_5.png)
+![Intersection](./wiki-images/pdt_design_5.png)
 
 _Cursor Placed at intersection of Two Edges._
 
-![Intersection](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_6.png)
+![Intersection](./wiki-images/pdt_design_6.png)
 
 _Intersection four Vertices, showing Before on the left and After on the Right, only Active Vertex has been moved._
 

@@ -1,6 +1,6 @@
 The PDT **Pivot Point**, hereafter **PP**, is intended to provide a location for rotating and scaling geometry in Edit Mode Only. It works as an independent location to the 3D Cursor. It can, however, be placed relative to Object geometry. This is the Interface found in the N Panel of the 3D View:
 
-![Pivot Point 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_1.png)
+![Pivot Point 1](./wiki-images/pdt_pivot_1.png)
 
 _Here the pivot point has been placed relative to the selected vertex._
 
@@ -20,13 +20,13 @@ The next row shows the **Pivot Location**, values can be entered here, or the bo
 
 On the next row is **To Selected**, which locates the PP on a selected set of geometry. The middle button is **To Cursor**, which locates the PP at the 3D Cursor location. The right button is **To Origin**, which locates the PP on the selected Object’s Origin, you must have a selected Object.
 
-![Pivot Point 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_2.png)
+![Pivot Point 2](./wiki-images/pdt_pivot_2.png)
 
 _Here the PP has been located on the weighted centre of the selected face._
 
 The next row has **Rotate** and **Angle**, To rotate selected geometry about the PP, first set the _Angle_ and click _Rotate_. Geometry is rotated about the View Plane (an axis normal to your screen).
 
-![Pivot Point 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_3.png)
+![Pivot Point 3](./wiki-images/pdt_pivot_3.png)
 
 _Here the selected geometry has been rotated 30 degrees about the PP._
 
@@ -50,10 +50,10 @@ You can write the PP location to the **Object** using the **PP Write** button, t
 
 You can then read back this information to place the PP using the ** PP Read** button. If the custom property are not there, either because it hasn’t been written, or because you have deleted it, an error is displayed.
 
-![Pivot Point 4](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_4.png)
+![Pivot Point 4](./wiki-images/pdt_pivot_4.png)
 
 _Confirmation is Required for the Write Operation._
 
-![Pivot Point 5](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_pivot_5.png)
+![Pivot Point 5](./wiki-images/pdt_pivot_5.png)
 
 _This is the custom property stored against the Object._

@@ -1,6 +1,6 @@
 The Menu for PDT Tools:
 
-![PDT Tools](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_7.png)
+![PDT Tools](./wiki-images/pdt_design_7.png)
 
 This section of the menu deals with the Tools, which work with their own variables, in some cases, they also use the Working Plane.
 
@@ -16,7 +16,7 @@ _Example 1_: Set the Input variables to two vertices in Edit Mode in Front view,
 
 _Example 2_: Set the Input variables to two objects in Object Mode in Top view, set _Working Plane_ to Top(X-Y), select the rotational object, select the centre object. The Distance variable is set to the apparent separation of the two objects in the top view, the Angle is set to the apparent angle relative to horizontal in the top view, the X, Y & Z inputs are set to the delta offset between the two vertices in the _view_ axes.
 
-![2D Measure](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_8.png)
+![2D Measure](./wiki-images/pdt_design_8.png)
 
 _Parameters set from two Vertices in Front Working Plane._
 
@@ -41,7 +41,7 @@ Selection: Select two vertices by any method.
 
 Example_1: Join two vertices, select two vertices that do not form part of the same face. If the vertices do form part of the same face you should use the standard Blender _Join_ command (hotkey j).
 
-![Join 2 Verts](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_9.png)
+![Join 2 Verts](./wiki-images/pdt_design_9.png)
 
 _The two Vertices have been joined to form, in this case, a Closed Loop, Before on the Left, After on the Right._
 
@@ -65,11 +65,11 @@ _Example 1_: Taper the end of a cube in front view - 25 degrees, set Angle to -2
 
 The significance of _RotY,MovX_ is that the Y axis is used as the rotation axis and vertices will be moved along the X axis, in View _Working Plane_ Mode, remember these are then _Local_ axes, not _Global_ ones.
 
-![Taper 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_10.png)
+![Taper 1](./wiki-images/pdt_design_10.png)
 
 _Before, the face is at 90 degrees to horizontal._
 
-![Taper 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_11.png)
+![Taper 2](./wiki-images/pdt_design_11.png)
 
 _After the face is now at 65 degrees to horizontal._
 
@@ -81,15 +81,15 @@ Selection: Select a set of Edges by any method.
 
 _Example 1_: Cut a set of edges at every point where they overlap, or intersect, select required edges, click _Intersect All_ button.
 
-![Intersect All 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_12.png)
+![Intersect All 1](./wiki-images/pdt_design_12.png)
 
 _Selected Edges Before._
 
-![Intersect All 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_13.png)
+![Intersect All 1](./wiki-images/pdt_design_13.png)
 
 _Selected Edges After, some have been removed._
 
-![Intersect All 3](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_14.png)
+![Intersect All 3](./wiki-images/pdt_design_14.png)
 
 _Selected Edges After Extrusion._
 
@@ -101,7 +101,7 @@ Selection: Select two Edges by any method.
 
 _Example 1_: Bisect two edges, select 2 co-planar edges, click _Bisector_ button.
 
-![Bisector](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_15.png)
+![Bisector](./wiki-images/pdt_design_15.png)
 
 _Bisected Edges, Before on Left, After on Right, you can see both Bisectors have been drawn._
 
@@ -115,7 +115,7 @@ The intersection point need to lie within the area of the face.
 
 Example_1: Extend one edge to a disconnected face, select one edge and one face, click Edge To Face.
 
-![Edge To Face](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_16.png)
+![Edge To Face](./wiki-images/pdt_design_16.png)
 
 _Edge Extended, Before on Left, After on Right._
 
@@ -131,11 +131,11 @@ The Profile settings is the same as for Blender Bevel command, i.e. ranges from 
 
 Example 1: Fillet a closed loop of edges at each corner radius 0.5, 6 segments, profile 0.5, select corner vertices to be filleted, set _Radius_ to 0.5, set _Segments_ to 6, set Profile to 0.5, check Use Vertices.
 
-![Fillet 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_17.png)
+![Fillet 1](./wiki-images/pdt_design_17.png)
 
 _The image shows two Before and Afters, in the bottom set Use Vertices was checked, in the top set it was not, this is how to fillet edges._
 
-![Fillet 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_design_24.png)
+![Fillet 2](./wiki-images/pdt_design_24.png)
 
 _Another Before and After, you can see the settings used to produce this._
 

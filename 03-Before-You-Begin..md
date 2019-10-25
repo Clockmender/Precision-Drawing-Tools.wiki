@@ -13,7 +13,7 @@ The first thing to establish is the **Working Plane**, here a number of choices 
 3) **Right(Y-Z)** - Uses Global Y and Z axes, if you want to work from the Left view, the working plane is also this as the axes remain the same.
 4) **View** - This uses axes relative to your screen, no matter how the 3D View is rotated, X is always view-horizontal, Y is always view-vertical and Z is always view-depth.
 
-![Working Plane](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_1.png)
+![Working Plane](./wiki-images/pdt_setup_1.png)
 
 _Setting the Working Plane._
 
@@ -21,7 +21,7 @@ Whatever your **View** is set to other than _View_, it does not matter how the v
 
 The second thing is whether you want Cursor, or Pivot Point locations to be based upon **Selected**, or **Current** values. Set _Selected_ if you want the Cursor to be placed relative to selected geometry, or _Current_ if you want it to be placed relative to its current location. For example, moving the cursor in _Current_ mode by a _Delta_ input of 1,3,2 will move the cursor relative to itself, so it moves this amount every time you activate the command.
 
-![Cursor Mode](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_2.png)
+![Cursor Mode](./wiki-images/pdt_setup_2.png)
 
 _Setting the Cursor/Pivot Point Movement Mode._
 
@@ -36,7 +36,7 @@ Then you can set the type of Operation you want to undertake, these will be disc
 7) Duplicate Geometry.
 8) Extrude Geometry.
 
-![Operation Mode](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_3.png)
+![Operation Mode](./wiki-images/pdt_setup_3.png)
 
 _Setting the Operation Mode._
 
@@ -44,6 +44,6 @@ Setting the _Operation_ mode determines what the buttons below this command actu
 
 Below is a table showing which Options are available in which Modes, including Edit, or Object modes in Blender:
 
-![Available Modes](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_setup_4.png)
+![Available Modes](./wiki-images/pdt_setup_4.png)
 
 Note! Only Edit and Object Modes are supported by PDT at present.

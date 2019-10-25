@@ -1,6 +1,6 @@
 The Menu for View Control.
 
-![View 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_view_1.png)
+![View 1](./wiki-images/pdt_view_1.png)
 
 This section deals with the View Control section of PDT, this menu uses its own variables.
 
@@ -40,6 +40,6 @@ This button sets the view orientation to what a Draughtsman understands as a tru
 
 `Quaternion(0.8205, 0.4247, -0.1759, -0.3399)`
 
-![View 2](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_view_2.png)
+![View 2](./wiki-images/pdt_view_2.png)
 
 _The Top Plane Axes Appear to be at 30 degrees to the View's Horizontal Axis._
