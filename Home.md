@@ -1,6 +1,6 @@
 ## Welcome to the Precision-Drawing-Tools (PDT) Wiki.
 
-![Introduction 1](https://github.com/Clockmender/Precision-Drawing-Tools/blob/v.1.1.5/wiki-images/pdt_intro_1.png)
+![Introduction 1](/wiki-images/pdt_intro_1.png)
 
 This is the home of PDT on GitHub, much more work needs to be done over the coming months, particularly with this Wiki.
 
