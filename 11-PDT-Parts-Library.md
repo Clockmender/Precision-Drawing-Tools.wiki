@@ -42,7 +42,7 @@ The principle of operation is therefore:
 
 * Place the 3D cursor where you want the objects to be located.
 * Enter any required search criteria, to narrow the list shown in the selector.
-* Select the type to work with; Objects, Collections, or materials.
+* Select the type to work with; Objects, Collections, or Materials.
 * Select the required object, collection, or material.
 * Click either _Append_, or _Link_.
 
