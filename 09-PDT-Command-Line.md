@@ -66,7 +66,11 @@ _Command was **sd0.2,,** a new edge has been created and topological integrity p
 
 In all cases the edges are split in two and then new vertex/vertices from these operations are then moved according to the command parameters. If you select such a combination of edges as to make a face, an error message is returned and the operation cancelled as this will, in all likelihood, result in bad topology.
 
-Note! Obviously unworkable commands like **da1,3,4** (duplicate geometry to an absolute location, resulting in all duplicate vertices having the same location) will quite reasonably result in an error message.
+**Fillet** commands will Fillet, or Bevel a corner, for single vertex corners, as in an edge loops, use the _v_ second letter, for edges, use _e_ second letter. this command requires 3 values; radius, number of segments and profile. Profile should be in range 0 to 1, 0.005 is a _convex_ fillet, 0.5 is a _concave_ fillet. So a command of _fv1.5,6,0.5_ will fillet vertices to radius 1.5, 6 segments, concave fillet.
+
+
+### Note!
+Obviously unworkable commands like **da1,3,4** (duplicate geometry to an absolute location, resulting in all duplicate vertices having the same location) will quite reasonably result in an error message.
 
 ### Maths Mode:
 
