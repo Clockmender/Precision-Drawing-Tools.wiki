@@ -11,6 +11,7 @@ PDT has a **Command Input**, which activates when you press Return. this takes t
 * C = Cursor commands.
 * D = Duplicate commands
 * E = Extrude Geometry commands
+* F = Fillet Commands
 * G = Grab, or move commands.
 * N = New Vertex commands.
 * P = Pivot commands.
