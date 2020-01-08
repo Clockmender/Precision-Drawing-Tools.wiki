@@ -145,4 +145,4 @@ Note! From version 1.1.8 the Fillet Tool now has an **Intersect** checkbox. When
 
 ![Fillet 3](./wiki-images/pdt_design_25.png)
 
-_Two examples of Before on the Left nd After on the Right._
+_Two examples of Before on the Left and After on the Right._
