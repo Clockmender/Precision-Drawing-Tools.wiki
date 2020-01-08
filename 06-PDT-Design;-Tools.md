@@ -140,3 +140,7 @@ _The image shows two Before and Afters, in the bottom set Use Vertices was check
 _Another Before and After, you can see the settings used to produce this._
 
 Tip! Using an **even** number of segments will result in better topology (no tris) where three bevels meet at 90 degree offsets, for example.
+
+Note! From version 1.1.8 the Fillet Tool now has an **Intersect** checkbox. When this is activated the toll will accept only two non-connected edges, or four vertices representing two non-connected edges. These two edges and first intersected, then the intersection vertex is filleted. The **Use Verts** checkbox is ignored in this mode of operation. Should these two edges not intersect in the **Working Plane**, an error is returned.
+
+![Fillet 3](./wiki-images/pdt_design_25.png)
