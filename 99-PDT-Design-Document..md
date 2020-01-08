@@ -195,3 +195,8 @@ This section will list the PDT Design Tools, their modes of operation and their 
 + Selections: _One or many vertices, or edges._
 + Inputs: _Radius, Segments, Profile, Use Verts._
 + Function: To fillet either single vertices, groups of vertices, or edges using parameters are described above in the inputs section. With Use Verts selected, only the vertices are filleted rather than the edges they might make up.
++ Note: For Version 1.1.8 and beyond, Fillet also works with Fillet Intersect Checkbox.
+    + Modes of Operation: _Edit._
+    + Selection: _Two non-connected Edges, or four vertices representing 2 non-connected Edges._
+    + Inputs: _Radius, Segments, Profile._
+    + Function: To Intersect then fillet two non connected edges using parameters are described above in the inputs section. With Use Verts selected, only the intersection vertex is filleted.
