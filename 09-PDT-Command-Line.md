@@ -83,6 +83,7 @@ Maths function ("M" primary letter) enable maths calculations to be input into o
 * D - send output to Distance.
 * A - send output to Angle.
 * P - send output to Percent.
+* O - Send Output to Maths Out Field.
 
 So, in the option quoted above, a command of **mx(1.2*sin(radians(54)))** results in the X coord being set to **0.97082**:
 
@@ -92,3 +93,8 @@ Alternatively a command of **md4*sqrt(2)** results in the Distance input being s
 
 ![Command Line 5](./wiki-images/pdt_command_5.png)
 
+From Version 1.1.8, Maths Function now can output to the Maths Output field:
+
+<img src="./wiki-images/pdt_command_7.png" width="250"><br>
+
+Here the command `mosqrt(34)*(2.3**3)` was used, meaning; Maths, Output, Square Root of 34 times 2.3 cubed. This value can be copied by floating your mouse over the field and keying CTRL+C, it can then be pasted anywhere.
