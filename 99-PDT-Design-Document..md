@@ -200,3 +200,5 @@ This section will list the PDT Design Tools, their modes of operation and their 
     + Selection: _Two non-connected Edges, or four vertices representing 2 non-connected Edges._
     + Inputs: _Radius, Segments, Profile._
     + Function: To Intersect then fillet two non connected edges using parameters are described above in the inputs section. With Use Verts selected, only the intersection vertex is filleted.
+
+_This Document is still under construction._
