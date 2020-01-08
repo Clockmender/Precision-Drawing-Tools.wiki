@@ -98,3 +98,5 @@ From Version 1.1.8, Maths Function now can output to the Maths Output field:
 <img src="./wiki-images/pdt_command_7.png" width="250"><br>
 
 Here the command `mosqrt(34)*(2.3**3)` was used, meaning; Maths, Output, Square Root of 34 times 2.3 cubed. This value can be copied by floating your mouse over the field and keying CTRL+C, it can then be pasted anywhere.
+
+There is also a **Re-Run Last Command** button to submit the last command line input, as shown in the image above.
