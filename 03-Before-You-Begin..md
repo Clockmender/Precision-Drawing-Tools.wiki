@@ -54,4 +54,6 @@ Note! From Version 1.1.8, Menu widths will affect how the menus are arranged, wi
 
 <img src="./wiki-images/pdt_op_2.png" width="200">
 
-PDT Add-on Preferences now also sets the Parts Library location and Debug mode.
+Note! PDT Add-on Preferences now also sets the Parts Library location and Debug mode.
+
+<img src="./wiki-images/pdt_op_3.png" width="400">
