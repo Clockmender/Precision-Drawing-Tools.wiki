@@ -46,4 +46,10 @@ Below is a table showing which Options are available in which Modes, including E
 
 ![Available Modes](./wiki-images/pdt_setup_4.png)
 
-Note! Only Edit and Object Modes are supported by PDT at present.
+Note! Only Edit and Object Modes are supported by PDT at present, Further, only Mesh Objects are supported, not Curves for now.
+
+Note! From Version 1.1.8, Menu widths will affect how the menus are arranged, with less items per row as the with decreases below a threshold set in the PDT Add-on's Preferences. Here are two sample Images:
+
+![Menu 1](./wiki-images/pdt_op_1.png))
+
+![Menu 1](./wiki-images/pdt_op_2.png))
