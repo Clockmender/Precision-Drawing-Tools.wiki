@@ -50,6 +50,8 @@ Note! Only Edit and Object Modes are supported by PDT at present, Further, only 
 
 Note! From Version 1.1.8, Menu widths will affect how the menus are arranged, with less items per row as the with decreases below a threshold set in the PDT Add-on's Preferences. Here are two sample Images:
 
-![Menu 1](./wiki-images/pdt_op_1.png))
+<img src="./wiki-images/pdt_op_1.png" width="180"><br>
 
-![Menu 1](./wiki-images/pdt_op_2.png))
+<img src="./wiki-images/pdt_op_2.png" width="200">
+
+PDT Add-on Preferences now also sets the Parts Library location and Debug mode.
