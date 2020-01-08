@@ -144,3 +144,5 @@ Tip! Using an **even** number of segments will result in better topology (no tri
 Note! From version 1.1.8 the Fillet Tool now has an **Intersect** checkbox. When this is activated the toll will accept only two non-connected edges, or four vertices representing two non-connected edges. These two edges and first intersected, then the intersection vertex is filleted. The **Use Verts** checkbox is ignored in this mode of operation. Should these two edges not intersect in the **Working Plane**, an error is returned.
 
 ![Fillet 3](./wiki-images/pdt_design_25.png)
+
+_Two examples of Before on the Left nd After on the Right._
