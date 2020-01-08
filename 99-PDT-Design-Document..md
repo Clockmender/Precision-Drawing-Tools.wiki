@@ -203,7 +203,7 @@ This section will list the PDT Design Tools, their modes of operation and their 
 
 ### PDT - Command Line.
 
-The purpose of this module is to be able to run Operations and Tools by simply typing in various commands. These commands consist of a Primary Letter, denoting the Operation and a secondary letter denoting the mode. This menu is aimed primarily at the experienced user who wants a faster mode of working.
+The purpose of this module is to be able to run Operations and Tools by simply typing in various commands. These commands consist of a Primary Letter, denoting the Operation and a secondary letter denoting the Mode. This menu is aimed primarily at the experienced user who wants a faster mode of working.
 
 Modes of Operation, in terms of Edit, or Object modes for example still apply as they would if the buttons in PDT Design, _et al_ where used. Working Plane and Selection Type also still apply and have been duplicated in this menu.
 
