@@ -201,4 +201,16 @@ This section will list the PDT Design Tools, their modes of operation and their 
     + Inputs: _Radius, Segments, Profile._
     + Function: To Intersect then fillet two non connected edges using parameters are described above in the inputs section. With Use Verts selected, only the intersection vertex is filleted.
 
+### PDT - Command Line.
+
+The purpose of this module is to be able to run Operations and Tools by simply typing in various commands. These commands consist of a Primary Letter, denoting the Operation and a secondary letter denoting the mode. This menu is aimed primarily at the experienced user who wants a faster mode of working.
+
+Modes of Operation, in terms of Edit, or Object modes for example still apply as they would if the buttons in PDT Design, _et al_ where used. Working Plane and Selection Type also still apply and have been duplicated in this menu.
+
+What follows the two input letters depends on the command, for example a _Delta_ command would require three cartesian values separated by commas. Whereas a _Directional_ command would require two values of length and angle, again separated by commas. Blank values are interpreted as 0.
+
+The Maths functions can be used to compute a value and send it to various Input fields, like Cartesian X for example. Output can also be sent to the Maths Output field, where it can be copied and pasted elsewhere.
+
+There is a _Re-Run_ icon the the right of the command line field, which will re-submit the command currently typed in.
+
 _This Document is still under construction._
