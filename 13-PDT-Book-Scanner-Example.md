@@ -2,7 +2,7 @@
 
 In this page we will show how to make this book scanner using PDT.
 
-<img src="./wiki-images/pdt_scan_1.png" width="350"><br>
+<img src="./wiki-images/pdt_scan_1.png" width="550"><br>
 
 This is considered a typical CAD design and consists of many parts that can be made by extruding a profile to make the 3D mesh. It should be noted that this is a preferred manner to work in the CAD environment, rather than starting with a 3D mesh and carving bits out of it. We will start with a component that has a hole in it so that process is explained properly.
 
