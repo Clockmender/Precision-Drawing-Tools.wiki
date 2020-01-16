@@ -201,7 +201,9 @@ This section will list the PDT Design Tools, their modes of operation and their 
     + Inputs: _Radius, Segments, Profile._
     + Function: To Intersect then fillet two non connected edges using parameters are described above in the inputs section. With Use Verts selected, only the intersection vertex is filleted.
 
-### PDT - Command Line.
+# Modules.
+
+## PDT - Command Line.
 
 The purpose of this module is to be able to run Operations and Tools by simply typing in various commands. These commands consist of a Primary Letter, denoting the Operation and a secondary letter denoting the Mode. This menu is aimed primarily at the experienced user who wants a faster mode of working.
 
@@ -212,5 +214,15 @@ What follows the two input letters depends on the command, for example a _Delta_
 The Maths functions can be used to compute a value and send it to various Input fields, like Cartesian X for example. Output can also be sent to the Maths Output field, where it can be copied and pasted elsewhere.
 
 There is a _Re-Run_ icon the the right of the command line field, which will re-submit the command currently typed in.
+
+### Command Line Functions.
+
+**1) Maths Function.**
+
+This function is triggered by the command line input starting with "m". Second letter can be:
+
+* x, y, z, a, d, p, o - these will send the output from the calculation to the appropriate Input field on the menu, with the letter being the first letter of the output field.
+
+Function Variables: **Self, Context, PG (PDT Parameter Groups), Expression and Output Field.** Output Field is sent as "mode" and worked in the function as "output_target". The results of the calculation are calculated into the field as "maths_result". Maths expressions are interpreted only against the calls in the Python Maths library, thus preventing any adverse results by interpreting any other library, or OS call.
 
 _This Document is still under construction._
