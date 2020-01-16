@@ -223,7 +223,11 @@ This function is triggered by the command line input starting with "m". Second l
 
 * x, y, z, a, d, p, o - these will send the output from the calculation to the appropriate Input field on the menu, with the letter being the first letter of the output field.
 
-Function Variables: **Self, Context, PG (PDT Parameter Groups), Expression and Output Field.** Output Field is sent as "mode" and worked in the function as "output_target". The results of the calculation are calculated into the field as "maths_result". Maths expressions are interpreted only against the calls in the Python Maths library, thus preventing any adverse results by interpreting any other library, or OS call.
+Function Name: **command_maths**
+
+Function Location: **pdt_command.py**
+
+Function Variables: **Self, Context, PG (PDT Parameter Group), Expression and Output Field.** Output Field is sent as "mode" and worked in the function as "output_target". The results of the calculation are calculated into the field as "maths_result". Maths expressions are interpreted only against the calls in the Python Maths library, thus preventing any adverse results by interpreting any other library, or OS call.
 
 This function is not used in any other part of PDT.
 
