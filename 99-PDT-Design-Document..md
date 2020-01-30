@@ -225,7 +225,7 @@ This function is triggered by the command line input starting with "m". Second l
 
 Function Name: **command_maths**
 
-Function Location: **pdt_command.py**
+Function Location: **pdt_com_functions.py**
 
 Function Variables: **Self, Context, PG (PDT Parameter Group), Expression and Output Field.** Output Field is sent as "mode" and worked in the function as "output_target". The results of the calculation are calculated into the field as "maths_result". Maths expressions are interpreted only against the calls in the Python Maths library, thus preventing any adverse results by interpreting any other library, or OS call.
 
