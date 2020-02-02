@@ -1,5 +1,7 @@
 ## There are a number of principles to be aware of before you begin working with PDT:
 
+Be sure to check Page [**98 Latest Release Menus**](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/98-PDT-Latest-Release-Menus) to see current layouts.
+
 1) PDT is split into several sections and this list will grow as the add-on develops.
 2) PDT has a concept of a **Working Plane** that applies in all Operations, i.e. those defined in the Design section and some in the Pivot Point section.
 3) PDT has been designed to work as far as possible in Edit and Object modes with many commands equally applicable to both.
