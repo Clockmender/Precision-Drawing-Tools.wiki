@@ -4,7 +4,7 @@ This page will show the menu layouts for the latest release of PDT.
 
 **Add-on Preferences**
 
-<img src="./wiki-images/pdt_preferences.png" width="250"><br>
+<img src="./wiki-images/pdt_preferences.png" width="350"><br>
 
 **PDT Design.**
 
