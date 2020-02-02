@@ -15,7 +15,7 @@ Patches and Commits, that may add new features and/or bug fixes may be downloade
 Installation should only be carried out in accordance with standard Blender Add-on procedure, i.e:
 
 1) Download the Release zip file and, optionally, move it to a secure location on your computer.
-2) Open Blender Preference and select "Addons" Tab.
+2) Open Blender Preference and select "Add-ons" Tab.
 3) Click "Install" and navigate to where you stored the downloaded zip file.
 4) Select the downloaded zip file and click "Install Add-on from File".
 5) Enable Add-on by checking checkbox as shown below:
