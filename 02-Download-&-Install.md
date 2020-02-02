@@ -1,5 +1,9 @@
 ## Precision Drawing Tools (PDT) Version 1.1.5
 
+Precision Drawing Tools, PDT, now ships with Blender 2.8x. In this case you need only enable the Add-on in User Preferences.
+
+However, the latest releases can be found on our GitHub.
+
 Downloads should only be taken the from the official releases page:
 
 https://github.com/Clockmender/Precision-Drawing-Tools/releases
