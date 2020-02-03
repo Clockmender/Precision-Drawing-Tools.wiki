@@ -121,7 +121,7 @@ With the introduction of v1.2.0, more commands have been introduced to the Comma
 
 **otc** Does what *Origin To Cursor* button does, i.e. set the object origin to the cursor location.
 
-The there are the three special cases of **nml**, **cen** & **int**. These should be preceded by the Operation letter, see Valid First Letters above, so putting the cursor at the intersection of two edges would be done with the command **cint**, creating a new vertex at the normal intersection would be done with the command **vnml**.
+Then there are the three special cases of **nml**, **cen** & **int**. These should be preceded by the Operation letter, see Valid First Letters above, so putting the cursor at the intersection of two edges would be done with the command **cint**, creating a new vertex at the normal intersection would be done with the command **vnml**.
 
 Clicking on any of the buttons in **PDT Design Operations**, or **PDT Design Tools** will write the equivalent command line expression into the command line input. So for example, filleting edges at 0.5 radius, 6 segments and 0.05 profile, as set in the inputs & using the *Fillet* button will write **fe0.5,5,0.05** into the command line input.
 
