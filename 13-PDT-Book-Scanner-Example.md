@@ -8,7 +8,7 @@ This is considered a typical CAD design and consists of many parts that can be m
 
 **Making the End Panels.**
 
-<img src="./wiki-images/pdt_scan_2.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_2.png" width="300"><br>
 _The End Panel in Edit Mode_
 
 For this we will start with a single vertex object at 0,0,0 (You will need to load the "Extra Objects" Add-on).
@@ -40,7 +40,7 @@ Extrude new vertex -0.04 in Z:
 
 You should now have this:
 
-<img src="./wiki-images/pdt_scan_3.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_3.png" width="300"><br>
 
 I have selected two vertices, join these two together with **Join 2 Verts** Tool.
 
@@ -56,7 +56,7 @@ Extrude 0.16 in Z:
 
 You should now have this:
 
-<img src="./wiki-images/pdt_scan_4.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_4.png" width="300"><br>
 
 Duplicate the selected vertices to the other side:
 
@@ -64,7 +64,7 @@ Set 3D Cursor, SHIFT+D, CTRL+M Y - standard Blender commands.
 
 Join the gaps using **Join 2 Verts** and you get this:
 
-<img src="./wiki-images/pdt_scan_5.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_5.png" width="300"><br>
 
 Select the vertices shown, they need filleting:
 
@@ -73,7 +73,7 @@ Select the vertices shown, they need filleting:
 
 This is the result:
 
-<img src="./wiki-images/pdt_scan_6.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_6.png" width="300"><br>
 
 Copy bottom left vertex 0.12 in Y & 0.1 in Z:
 
@@ -96,7 +96,7 @@ Set 3D Cursor, SHIFT+D, CTRL+M Y - standard Blender commands.
 
 Join the gaps using **Join 2 Verts** and you get this:
 
-<img src="./wiki-images/pdt_scan_7.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_7.png" width="300"><br>
 
 Select the vertices shown, they need filleting:
 
@@ -105,19 +105,19 @@ Select the vertices shown, they need filleting:
 
 You should now have this:
 
-<img src="./wiki-images/pdt_scan_8.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_8.png" width="300"><br>
 
 Join these two vertices each side using **Join 2 Verts** Tool giving this:
 
-<img src="./wiki-images/pdt_scan_9.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_9.png" width="300"><br>
 
 Select these vertices and key F - (Blender Face command) to give this:
 
-<img src="./wiki-images/pdt_scan_10.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_10.png" width="300"><br>
 
 Switch selection (CTRL+I), select four vertices across joins and make Face again giving this:
 
-<img src="./wiki-images/pdt_scan_11.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_11.png" width="300"><br>
 
 Duplicate entire geometry -0.02 in X:
 
@@ -126,11 +126,11 @@ Duplicate entire geometry -0.02 in X:
 
 You should now have this:
 
-<img src="./wiki-images/pdt_scan_12.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_12.png" width="300"><br>
 
 Select both outer edge rings and choose **Edge** => **Bridge Edge Loops**, repeat for inner edge loops to get all the faces:
 
-<img src="./wiki-images/pdt_scan_13.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_13.png" width="300"><br>
 _Shown in Face Mode_
 
 Exit Edit Mode, name object "End-R" and duplicate Object (SHIFT+D), rename this new object "End-L".
@@ -144,7 +144,7 @@ Edit new "End-L" Object and mirror all faces about X Axis.
 
 You should now have two ends like this:
 
-<img src="./wiki-images/pdt_scan_14.png" width="200"><br>
+<img src="./wiki-images/pdt_scan_14.png" width="300"><br>
 
 You should be able to see the advantages of making end profiles, then bridging the edge loops to make an extruded shape. This avoids duplicated geometry and also allows for holes in the object by making faces that split across the hole. I would then add an **Edge Modifier** to the objects to clean up the shading and of course make a suitable material.
 
