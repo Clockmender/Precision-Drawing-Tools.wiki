@@ -100,3 +100,29 @@ From Version 1.1.8, Maths Function now can output to the Maths Output field:
 Here the command `mosqrt(34)*(2.3**3)` was used, meaning; Maths, Output, Square Root of 34 times 2.3 cubed. This value can be copied by floating your mouse over the field and keying CTRL+C, it can then be pasted anywhere.
 
 There is also a **Re-Run Last Command** button to submit the last command line input, as shown in the image above.
+
+### Command Line Additions for v1.2.0.
+
+With the introduction of v1.2.0, more commands have been introduced to the Command Line module, they are:
+
+**ad2** Does what *Set A/D 2D* button does, ie. measure distance & angle from 2 points.
+
+**ad3** Does what *Set A/D 3D* button does, ie. measure distance & angle from 3 points.
+
+**j2V** Does what *Join 2 Verts* button does, i.e. join 2 vertices into an edge.
+
+**bis** Does what *Bisect* button does, i.e. bisect two intersecting edges.
+
+**etf** Does what *Edge To Face* button does, i.e. extrude edge to intersecting face.
+
+**intall** Does what *Intersect All* button does, i.e. break a set of edges where they intersect.
+
+**tap** Does what *Taper* button does, i.e. taper geometry at a user defined angle and axis set.
+
+**otc** Does what *Origin To Cursor* button does, i.e. set the object origin to the cursor location.
+
+The there are the three special cases of **nml**, **cen** & **int**. These should be preceded by the Operation letter, see Valid First Letters above, so putting the cursor at the intersection of two edges would be done with the command **cint**, creating a new vertex at the normal intersection would be done with the command **vnml**.
+
+Clicking on any of the buttons in **PDT Design Operations**, or **PDT Design Tools** will write the equivalent command line expression into the command line input. So for example, filleting edges at 0.5 radius, 6 segments and 0.05 profile, as set in the inputs & using the *Fillet* button will write **fe0.5,5,0.05** into the command line input.
+
+Entering a blank expression into the command line will result in **no action**, i.e. it will be ignored.
