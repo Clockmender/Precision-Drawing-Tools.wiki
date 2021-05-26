@@ -1,1 +1,1 @@
-Precision Drawing Tools Wiki, Version 1.2.0
+Precision Drawing Tools Wiki, Version 1.2.0 and Later
