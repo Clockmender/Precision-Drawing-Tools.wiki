@@ -1,4 +1,4 @@
-## Precision Drawing Tools (PDT) Version 1.1.5
+## Precision Drawing Tools (PDT) Version 1.1.5 and Later.
 
 Precision Drawing Tools, PDT, now ships with Blender 2.8x. In this case you need only enable the Add-on in User Preferences.
 
