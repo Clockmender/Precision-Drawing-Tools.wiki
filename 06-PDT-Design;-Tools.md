@@ -55,7 +55,7 @@ _Example 1_: Set Object Origin to 1,3,2 in Edit Mode, set X, Y & Z inputs to 1,3
 
 ### Taper:
 
-This button is used to taper one face of an object to a predefined angle. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
+This button is used to taper one face of an object, by rotating selected vertices about a fulcrum point, whilst maintaining the projection of associated edges, to a predefined angle. You can see a full list of available options in the table on [Page 3](https://github.com/Clockmender/Precision-Drawing-Tools/wiki/3-Before-You-Begin.) of this Wiki for both Edit and Object modes. Here the _Working Plane_ setting is irrelevant. This Tool works only in Edit Mode.
 
 Uses: Move/Rot Axis Selector.
 
